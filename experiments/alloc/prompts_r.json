@@ -1,0 +1,162 @@
+[
+  {
+    "id": "r01",
+    "category": "static_scene",
+    "prompt": "A sunlit attic room with a vintage dressmaker's mannequin, bolts of colorful fabric and dust motes floating in a slanted window beam, photorealistic photograph"
+  },
+  {
+    "id": "r02",
+    "category": "text_rendering",
+    "prompt": "A bakery shopfront with 'FRESH BREAD DAILY' painted in gold leaf letters across the window glass, warm interior glow spilling onto the pavement, evening street photograph"
+  },
+  {
+    "id": "r03",
+    "category": "face",
+    "prompt": "Close-up portrait of a female firefighter with soot smudged on her cheek, helmet tucked under one arm, station bay doors behind, gritty documentary photography"
+  },
+  {
+    "id": "r04",
+    "category": "many_objects",
+    "prompt": "A garden potting bench flat lay with exactly fifteen distinct items: terracotta pots, a hand trowel, pruning shears, seed packets, gardening gloves, a watering can, a ball of twine, plant labels, a dibber, a hand fork, a kneeling pad, a spray bottle, a roll of burlap, flower bulbs and a canvas tote, overhead photograph"
+  },
+  {
+    "id": "r05",
+    "category": "fine_texture",
+    "prompt": "Extreme macro photograph of bark on an old oak tree, deep ridges and pale lichen patches revealed in raking light, sharp structural detail"
+  },
+  {
+    "id": "r06",
+    "category": "flat_illustration",
+    "prompt": "Flat vector illustration of a toucan perched on a branch with an oversized beak, bold geometric shapes, limited palette of exactly three colors, clean edges, no gradients, tropical poster style"
+  },
+  {
+    "id": "r07",
+    "category": "architecture",
+    "prompt": "A row of pastel-colored Victorian townhouses with ornate bay windows along a steep foggy street, viewed from below, wide angle architectural photography"
+  },
+  {
+    "id": "r08",
+    "category": "food",
+    "prompt": "A whole roasted branzino fish on a ceramic platter with charred lemon slices, fresh herbs and an olive oil drizzle, rustic mediterranean table, natural light, food photography"
+  },
+  {
+    "id": "r09",
+    "category": "animal",
+    "prompt": "A pair of mandarin ducks swimming on a still forest pond, intricate orange and green plumage, soft reflections on the water, telephoto wildlife photography"
+  },
+  {
+    "id": "r10",
+    "category": "hands",
+    "prompt": "Detailed photograph of a glassblower's hands shaping a molten gob of glass on the end of a blowpipe, orange furnace glow on the skin, dark workshop background, macro lens"
+  },
+  {
+    "id": "r11",
+    "category": "crowd",
+    "prompt": "A dense crowd of fans flooding out of a football stadium after a match, scarves held high, evening floodlights and steam venting from the concourse, elevated wide photograph"
+  },
+  {
+    "id": "r12",
+    "category": "product",
+    "prompt": "Studio product photograph of a brushed stainless steel insulated bottle with a matte black cap on a warm beige seamless background, soft gradient shadow, minimalist commercial photography"
+  },
+  {
+    "id": "r13",
+    "category": "painting_style",
+    "prompt": "An ink wash painting of misty karst mountains with a lone white heron standing in the shallows, graded gray tones bleeding into wet rice paper, minimalist composition"
+  },
+  {
+    "id": "r14",
+    "category": "pattern",
+    "prompt": "Seamless repeating pattern of tiny green frogs sitting on lily pads among stylized ripples, playful storybook style, flat design"
+  },
+  {
+    "id": "r15",
+    "category": "action_scene",
+    "prompt": "A mountain biker mid-air over a rocky gap on a forest trail, dust and leaves frozen behind the rear wheel, bright daylight, action sports photography"
+  },
+  {
+    "id": "r16",
+    "category": "landscape",
+    "prompt": "A glacial lake dotted with floating ice chunks beneath jagged peaks under a clear arctic sky, wide-angle landscape photography"
+  },
+  {
+    "id": "r17",
+    "category": "night_scene",
+    "prompt": "A neon-lit diner exterior at two in the morning with a lone trucker visible in a booth, rain-slicked parking lot reflecting the sign, cinematic night photograph"
+  },
+  {
+    "id": "r18",
+    "category": "water",
+    "prompt": "A group of jellyfish pulsing through dark water illuminated by a diver's torch, translucent bells glowing, deep blue underwater photograph"
+  },
+  {
+    "id": "r19",
+    "category": "vehicle",
+    "prompt": "A vintage cream Vespa scooter parked outside a flower shop on a cobblestone street, a basket of fresh blooms on the front rack, soft morning light, analog film photograph"
+  },
+  {
+    "id": "r20",
+    "category": "interior",
+    "prompt": "A minimalist tea room interior with tatami mat flooring, a low lacquer table and a single ikebana arrangement, soft light filtering through shoji screens, interior photography"
+  },
+  {
+    "id": "r21",
+    "category": "sports",
+    "prompt": "A pole vaulter arching over the crossbar at a night athletics meet, stadium lights flaring behind, professional sports photography"
+  },
+  {
+    "id": "r22",
+    "category": "music",
+    "prompt": "A bagpiper in full Highland dress performing on a foggy castle esplanade at dawn, mist drifting across the stones, documentary music photography"
+  },
+  {
+    "id": "r23",
+    "category": "science",
+    "prompt": "A seismograph needle tracing a jagged line across a rotating smoked drum in a dim stone observatory, warm brass lamp light, science magazine photograph"
+  },
+  {
+    "id": "r24",
+    "category": "fantasy",
+    "prompt": "A clockwork phoenix rising from a pile of brass gears wreathed in blue flame inside a ruined alchemist's tower, steampunk fantasy digital art"
+  },
+  {
+    "id": "r25",
+    "category": "winter",
+    "prompt": "A troop of snow monkeys soaking in a steaming outdoor hot spring surrounded by falling snow, steam rising off the water, winter wildlife photography"
+  },
+  {
+    "id": "r26",
+    "category": "desert",
+    "prompt": "A petrified forest of fossilized tree trunks scattered across colorful badlands at golden hour, striped hills behind, desert photography"
+  },
+  {
+    "id": "r27",
+    "category": "ocean",
+    "prompt": "A flock of pelicans gliding in formation low over glassy water at dawn, pink sky reflected on the surface, telephoto ocean photography"
+  },
+  {
+    "id": "r28",
+    "category": "city",
+    "prompt": "A dense Mumbai street scene with black-and-yellow taxis, street food vendors and heavy monsoon clouds gathering overhead, vibrant city photography"
+  },
+  {
+    "id": "r29",
+    "category": "face",
+    "prompt": "Portrait of a young boy with a gap-toothed grin holding up a jar of tadpoles, a summer pond behind him, golden hour light, family photography"
+  },
+  {
+    "id": "r30",
+    "category": "text_rendering_small",
+    "prompt": "A yellow sticky note on a computer monitor reading 'BACK IN 5 MIN' in black marker handwriting, the edge of a cluttered desk visible, office photograph"
+  },
+  {
+    "id": "r31",
+    "category": "many_objects",
+    "prompt": "A musician's gig bag contents flat lay with exactly fourteen distinct items: a clip-on tuner, spare string packs, a coiled instrument cable, a pick holder, a capo, a metronome, a sheet music folder, a pencil, an eraser, a water bottle, headphones, a power bank, a taped setlist and a small towel, overhead photograph"
+  },
+  {
+    "id": "r32",
+    "category": "abstract",
+    "prompt": "Abstract light painting photograph of swirling neon green and violet trails drawn in mid-air against a pitch black background, long exposure"
+  }
+]

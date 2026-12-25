@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q01",
+    "category": "static_scene",
+    "prompt": "A minimalist Scandinavian bedroom at blue hour, linen curtains half drawn, a single oak chair beside a floor lamp, soft shadows on white walls, photorealistic interior photography"
+  },
+  {
+    "id": "q02",
+    "category": "text_rendering",
+    "prompt": "A chalkboard menu in a cozy cafe, the words 'TODAY'S SPECIAL: MUSHROOM SOUP' written in neat white chalk lettering inside a wooden frame, warm ambient light, photograph"
+  },
+  {
+    "id": "q03",
+    "category": "face",
+    "prompt": "Portrait of a young female astronaut in a white helmet with the visor raised, freckles clearly visible, determined expression, soft studio lighting, shot on an 85mm lens"
+  },
+  {
+    "id": "q04",
+    "category": "many_objects",
+    "prompt": "A flat lay of a hiking backpack's contents on a gray blanket with exactly fifteen distinct items: a red carabiner, a paperback novel, two AA batteries, a brass compass, a granola bar, a steel water bottle, sunglasses, a folded rain jacket, a compact camera, a spiral notebook, a pencil case, a snack bag, a keychain, a small flashlight and a folded paper map"
+  },
+  {
+    "id": "q05",
+    "category": "fine_texture",
+    "prompt": "Extreme macro photograph of rusted iron on an old ship hull, flaking orange paint over dark pitted metal, peeling layers in sharp structural detail, overcast diffuse light"
+  },
+  {
+    "id": "q06",
+    "category": "flat_illustration",
+    "prompt": "Flat vector illustration of a coffee cup and a croissant on a saucer, bold geometric shapes, limited palette of exactly two colors, clean edges, no gradients, modern icon style"
+  },
+  {
+    "id": "q07",
+    "category": "architecture",
+    "prompt": "A spiral staircase in a white board-formed concrete stairwell photographed from directly below, a circular skylight overhead, strong geometric shadows, minimalist architectural photography"
+  },
+  {
+    "id": "q08",
+    "category": "food",
+    "prompt": "A bowl of tonkotsu ramen with a halved soft-boiled egg, nori sheets, sliced scallions and visible steam, chopsticks resting on the rim, dark moody restaurant lighting, food photography"
+  },
+  {
+    "id": "q09",
+    "category": "animal",
+    "prompt": "A snow leopard resting on a rocky ledge in the Himalayas, thick spotted tail curled around its paws, misty mountain valley behind, telephoto wildlife photography, soft overcast light"
+  },
+  {
+    "id": "q10",
+    "category": "hands",
+    "prompt": "Close-up photograph of a potter's hands shaping wet clay on a spinning wheel, clay splatter on the forearms, warm workshop lamp light, macro lens, shallow depth of field"
+  },
+  {
+    "id": "q11",
+    "category": "crowd",
+    "prompt": "A packed night market street in Taipei, crowds walking under strings of glowing red lanterns, steam rising from food stalls, long exposure light trails, cinematic atmosphere"
+  },
+  {
+    "id": "q12",
+    "category": "product",
+    "prompt": "Studio product photograph of a transparent glass perfume bottle with amber liquid and a brushed gold cap on a black reflective surface, single hard light source, luxury commercial photography"
+  },
+  {
+    "id": "q13",
+    "category": "painting_style",
+    "prompt": "Watercolor painting of a Venetian canal at sunset, gondola silhouettes, loose wet-on-wet brushstrokes with colors bleeding into each other, visible cold-press paper texture"
+  },
+  {
+    "id": "q14",
+    "category": "pattern",
+    "prompt": "Seamless repeating textile pattern of small white daisies with yellow centers on a navy blue background, hand-drawn look with slight organic irregularities, flat design"
+  },
+  {
+    "id": "q15",
+    "category": "action_scene",
+    "prompt": "A skateboarder mid-air performing a kickflip down a subway staircase, the board rotating beneath his feet, motion frozen sharp, urban daylight street photography"
+  },
+  {
+    "id": "q16",
+    "category": "landscape",
+    "prompt": "A winding dirt road through golden autumn hills toward distant snow-capped mountains, scattered lone pine trees, dramatic broken cloud sky, wide-angle landscape photography"
+  },
+  {
+    "id": "q17",
+    "category": "night_scene",
+    "prompt": "A quiet suburban street at night during heavy snowfall, warm yellow streetlights glowing through the falling snow, a single parked car with snow on its roof, long exposure photograph"
+  },
+  {
+    "id": "q18",
+    "category": "water",
+    "prompt": "Underwater photograph of a sea turtle swimming over a coral reef, sunbeams piercing the surface far above, streams of bubbles rising, clear blue water, wide-angle lens"
+  },
+  {
+    "id": "q19",
+    "category": "vehicle",
+    "prompt": "A vintage red double-decker bus crossing an iron bridge at dawn, light fog over the river, wet pavement reflections, cinematic film still"
+  },
+  {
+    "id": "q20",
+    "category": "interior",
+    "prompt": "A cozy reading nook built into a rounded bay window seat, stacked hardcover books, a plaid blanket, rain streaming down the glass panes, warm lamp light, interior photography"
+  },
+  {
+    "id": "q21",
+    "category": "sports",
+    "prompt": "A tennis player at the top of her serve on a clay court, ball tossed high, muscles tense, clay dust particles frozen in the air, professional sports photography"
+  },
+  {
+    "id": "q22",
+    "category": "music",
+    "prompt": "A jazz drummer performing on a dimly lit club stage, cymbal blurred in motion, sweat droplets frozen mid-air, smoke haze in the spotlight beams, black and white concert photography"
+  },
+  {
+    "id": "q23",
+    "category": "science",
+    "prompt": "A glass Erlenmeyer flask with bubbling blue liquid on a laboratory bench, blurred scientists in white coats working behind, shallow depth of field, science magazine photograph"
+  },
+  {
+    "id": "q24",
+    "category": "fantasy",
+    "prompt": "An ancient moss-covered stone bridge over a glowing blue river in a misty enchanted forest, floating paper lanterns in the air, epic fantasy concept art, highly detailed"
+  },
+  {
+    "id": "q25",
+    "category": "winter",
+    "prompt": "A lone wooden cabin with smoke rising from its chimney in a vast snowy plain at dusk, pink and blue sky gradient, a trail of tiny footprints leading to the door, minimalist winter photography"
+  },
+  {
+    "id": "q26",
+    "category": "desert",
+    "prompt": "Wind-carved sand dunes at sunset with sharp ridgelines and long shadows, a single camel caravan silhouette on the distant horizon, warm orange tones, desert photography"
+  },
+  {
+    "id": "q27",
+    "category": "ocean",
+    "prompt": "Top-down aerial drone photograph of turquoise waves crashing on a white sand beach, foam forming natural lace patterns on the shoreline, vibrant tropical colors"
+  },
+  {
+    "id": "q28",
+    "category": "city",
+    "prompt": "A rainy neon-lit alley in Seoul at night, hanging signs with glowing Korean characters, deep puddle reflections, a person with a transparent umbrella walking away, cyberpunk photograph"
+  },
+  {
+    "id": "q29",
+    "category": "face",
+    "prompt": "Candid portrait of a laughing toddler with flour dusted on her cheeks in a bakery kitchen, warm morning window light, shot on a 50mm lens, family photography"
+  },
+  {
+    "id": "q30",
+    "category": "text_rendering_small",
+    "prompt": "A handwritten letter on cream stationery, the phrase 'Meet me at the old oak tree' written in elegant cursive ink across the top, a dried flower pressed beside the text, soft daylight photograph"
+  },
+  {
+    "id": "q31",
+    "category": "many_objects",
+    "prompt": "A workshop pegboard wall with exactly twelve neatly paint-outlined tools hanging in order: claw hammer, wrench set, pliers, four screwdrivers, handsaw, tape measure, spirit level, wood chisel, rubber mallet, spring clamp, utility knife and safety goggles, straight-on workshop photograph"
+  },
+  {
+    "id": "q32",
+    "category": "abstract",
+    "prompt": "Abstract expressionist painting with bold sweeping diagonal strokes of crimson, black and gold, thick visible impasto texture, energetic composition, gallery photograph of the canvas"
+  }
+]

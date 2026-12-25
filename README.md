@@ -26,6 +26,30 @@ Drift is LPIPS between an image made with the batched schedule and the solo cach
 
 Full write-up: [study](docs/results/flux-batch-decision/README.md).
 
+## Follow-up: which requests should skip?
+
+![Quality loss by skip rule](docs/media/results.png)
+
+At step 4 of an 8-step run, cache-dit skips the requests whose first block changed least (relative diff below 0.12). On the distilled LoRAs tested, those were the requests that lost the most from skipping. Skipping the ones **above** a cut-off instead did better. Rules and pass criteria were written before each run.
+
+Loss is LPIPS to the uncached image added by skipping step 4, averaged over all 64 samples (FLUX.1-dev, 1024px, batch 1, H100).
+
+| Test | Skips | cache-dit gate | Random | Flipped gate |
+|---|---|---|---|---|
+| Turbo 8-step, equal skip count | 35 | 0.038 | 0.028 | **0.017** |
+| Hyper 8-step, equal skip count | 54 | 0.067 | 0.060 | **0.053** |
+| Turbo 8-step, fixed cut-off on new prompts | 34 vs 37 | 0.037 | 0.029 at 37 | **0.020** |
+
+- The gap is large on Turbo and smaller on Hyper (about 20% lower loss).
+- The fixed cut-off (`diff > 0.1187`) was chosen on the first Turbo run only.
+- Tested for one step, two LoRAs on one base model. This is not a general rule about cache gates.
+
+Details: [alloc](experiments/alloc/PREREG.md), [replication and cut-off](experiments/cutoff/PREREG.md).
+
+## A fidelity bound for one setting
+
+FLUX.1-dev, 28 steps, warmup 8, threshold 0.08, on 100 new prompts: 2 of 100 images differed from uncached by LPIPS above 0.15, at a 1.43x median speedup. That supports "fewer than 10% of requests exceed 0.15" at 95% confidence, for this setting and prompts like these. Threshold 0.12 exceeded it on 6 of 32. Details: [guarantee](experiments/guarantee/PREREG.md).
+
 ## System design
 
 ![High level design](docs/design/hld.png)
@@ -56,4 +80,4 @@ Set `BENCH_TIMEOUT` (seconds) to cap GPU spend. Harness details: [bench/SPEC.md]
 
 ## Credits
 
-Built on [cache-dit](https://github.com/vipshop/cache-dit) (Apache-2.0); `steps_mask_from_bins` in `bench/bench_common.py` mirrors its step-mask function for testing. Images are generated with [FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) under its non-commercial license. No license has been selected for this repository yet.
+Built on [cache-dit](https://github.com/vipshop/cache-dit) (Apache-2.0); `steps_mask_from_bins` in `bench/bench_common.py` mirrors its step-mask function for testing. Images are generated with [FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) under its non-commercial license. The 8-step LoRAs are [FLUX.1-Turbo-Alpha](https://huggingface.co/alimama-creative/FLUX.1-Turbo-Alpha) and [Hyper-SD](https://huggingface.co/ByteDance/Hyper-SD). Code is MIT licensed; see [LICENSE](LICENSE).

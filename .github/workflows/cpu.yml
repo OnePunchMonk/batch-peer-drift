@@ -17,3 +17,5 @@ jobs:
       # The bench is self-contained in bench/ (no src/ or tests/ dependency).
       - name: Run bench unit tests
         run: python -m unittest discover -s bench -v
+      - name: Run experiment analysis tests
+        run: python -m unittest discover -s experiments/alloc -v

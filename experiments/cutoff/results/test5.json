@@ -1,0 +1,13 @@
+{
+ "run_valid": true,
+ "n": 64,
+ "k_ord": 34,
+ "k_flip": 37,
+ "loss_ord": 0.03657922844286077,
+ "loss_flip": 0.020371034119307296,
+ "random_at_k_flip": 0.028835168522675758,
+ "c1": true,
+ "c2": true,
+ "c3": true,
+ "verdict": "PASS"
+}

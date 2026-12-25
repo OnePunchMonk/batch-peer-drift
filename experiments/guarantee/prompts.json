@@ -1,0 +1,502 @@
+[
+  {
+    "id": "t001",
+    "category": "static_scene",
+    "prompt": "A sunlit Moroccan riad courtyard with a bubbling tiled fountain, potted palms and horseshoe arches, patterned floor tiles, midday photograph"
+  },
+  {
+    "id": "t002",
+    "category": "text_rendering",
+    "prompt": "A brass plaque on a park gate engraved with 'BOTANICAL GARDENS EST. 1894' in serif capitals, ivy curling around the edges, daylight photograph"
+  },
+  {
+    "id": "t003",
+    "category": "face",
+    "prompt": "Studio portrait of a middle-aged man with a gray handlebar mustache and round spectacles, raised-eyebrow expression, plain gray backdrop, 85mm lens"
+  },
+  {
+    "id": "t004",
+    "category": "many_objects",
+    "prompt": "A kitchen counter flat lay with exactly eighteen distinct items: wooden spoon, garlic bulb, olive oil bottle, cast iron skillet, lemon, honey jar, whisk, measuring cups, tea towel, salt cellar, pepper mill, cutting board, chef's knife, egg timer, recipe book, potted herb, colander and dish soap, overhead photograph"
+  },
+  {
+    "id": "t005",
+    "category": "fine_texture",
+    "prompt": "Extreme macro photograph of a dragonfly's compound eye, thousands of hexagonal facets catching the light, dark blurred background, scientific macro photography"
+  },
+  {
+    "id": "t006",
+    "category": "flat_illustration",
+    "prompt": "Flat vector illustration of a bicycle leaning against a lamppost, bold geometric shapes, limited palette of exactly three colors, clean edges, no gradients, retro poster style"
+  },
+  {
+    "id": "t007",
+    "category": "architecture",
+    "prompt": "A Gothic cathedral nave photographed looking up at ribbed vaults, colored light streaming through stained glass windows, tiny congregation below, wide angle architectural photography"
+  },
+  {
+    "id": "t008",
+    "category": "food",
+    "prompt": "A tall slice of layered chocolate cake on a ceramic plate with a silver fork, cocoa powder dusting, dark moody background, studio food photography"
+  },
+  {
+    "id": "t009",
+    "category": "animal",
+    "prompt": "A harbor seal pup resting on a rocky shore, large dark eyes and wet whiskers, gray overcast coastal light, telephoto wildlife photography"
+  },
+  {
+    "id": "t010",
+    "category": "text_rendering_small",
+    "prompt": "A museum wall plaque reading 'TYRANNOSAURUS REX — LATE CRETACEOUS' in clean sans-serif print beside a fossil display, soft gallery lighting, photograph"
+  },
+  {
+    "id": "t011",
+    "category": "hands",
+    "prompt": "Detailed photograph of a barista's hands pouring a rosetta latte art pattern into a ceramic cup, steam rising, cafe counter background, macro lens"
+  },
+  {
+    "id": "t012",
+    "category": "crowd",
+    "prompt": "A dense crowd at an outdoor music festival at sunset, thousands of hands raised, confetti drifting through golden haze, elevated wide angle photograph"
+  },
+  {
+    "id": "t013",
+    "category": "product",
+    "prompt": "Studio product photograph of a single white leather sneaker on a pale pink seamless background, soft diffused shadow, minimalist commercial photography"
+  },
+  {
+    "id": "t014",
+    "category": "painting_style",
+    "prompt": "A pointillist painting of a park lake with rowboats and willow trees, thousands of tiny distinct dots of pure color, visible canvas texture, gallery photograph"
+  },
+  {
+    "id": "t015",
+    "category": "pattern",
+    "prompt": "Seamless wallpaper pattern of art deco fan and chevron motifs in emerald green and cream, perfectly symmetrical repeating design, flat style"
+  },
+  {
+    "id": "t016",
+    "category": "action_scene",
+    "prompt": "A golden retriever mid-leap catching a frisbee at a sandy beach, water spray frozen around its paws, bright sunny day, action sports photography"
+  },
+  {
+    "id": "t017",
+    "category": "landscape",
+    "prompt": "Layered blue mountain ridges receding into atmospheric haze at sunrise, a sea of clouds filling the valleys below, minimalist wide-angle landscape photography"
+  },
+  {
+    "id": "t018",
+    "category": "night_scene",
+    "prompt": "A glowing ferris wheel against a dark night sky at a seaside carnival, long exposure light trails from the cabins, distant ocean horizon, night photograph"
+  },
+  {
+    "id": "t019",
+    "category": "water",
+    "prompt": "A waterfall plunging into an emerald jungle pool, long exposure silky water, moss-covered boulders and drifting mist, lush green surroundings, nature photograph"
+  },
+  {
+    "id": "t020",
+    "category": "vehicle",
+    "prompt": "A vintage steam locomotive crossing a stone viaduct in the Scottish highlands, white steam plume trailing behind, morning light, cinematic photograph"
+  },
+  {
+    "id": "t021",
+    "category": "interior",
+    "prompt": "A grand hotel lobby interior with a polished marble floor, crystal chandelier and velvet armchairs, symmetrical composition, wide angle interior photography"
+  },
+  {
+    "id": "t022",
+    "category": "sports",
+    "prompt": "A rock climber on an overhanging granite wall, chalk dust on her hands, dramatic side light, rope trailing below, adventure sports photography"
+  },
+  {
+    "id": "t023",
+    "category": "music",
+    "prompt": "A blues guitarist playing a sunburst electric guitar on an outdoor festival stage at dusk, crowd silhouettes in the foreground, warm stage lights, concert photography"
+  },
+  {
+    "id": "t024",
+    "category": "science",
+    "prompt": "A radio telescope dish array under a brilliant starry night sky in a remote desert, small red lights on the structures, long exposure science photograph"
+  },
+  {
+    "id": "t025",
+    "category": "fantasy",
+    "prompt": "A dragon perched on a ruined castle tower at sunset, iridescent scales catching the last light, storm clouds gathering behind, epic fantasy digital art"
+  },
+  {
+    "id": "t026",
+    "category": "winter",
+    "prompt": "Ice skaters gliding on a frozen lake surrounded by snow-covered pine forest at twilight, visible breath, warm string lights along the shore, winter photography"
+  },
+  {
+    "id": "t027",
+    "category": "desert",
+    "prompt": "A solitary Joshua tree silhouetted against a purple desert sunset, scattered granite boulders, first stars appearing overhead, desert photography"
+  },
+  {
+    "id": "t028",
+    "category": "ocean",
+    "prompt": "A pod of dolphins leaping alongside a sailboat's bow wave, spray backlit by low sunlight, deep blue open ocean, telephoto ocean photography"
+  },
+  {
+    "id": "t029",
+    "category": "city",
+    "prompt": "A vintage tram crossing a historic European square with a clock tower, pigeons scattering, warm evening light on old facades, city photography"
+  },
+  {
+    "id": "t030",
+    "category": "abstract",
+    "prompt": "Abstract fluid art with marbled swirls of teal, white and copper, cell and lacing patterns throughout, top-down photograph of the cured surface"
+  },
+  {
+    "id": "t031",
+    "category": "static_scene",
+    "prompt": "A quiet Greek island alley with whitewashed walls, a blue domed church in the distance and bougainvillea spilling over a stone wall, midday photograph"
+  },
+  {
+    "id": "t032",
+    "category": "text_rendering",
+    "prompt": "A graffiti mural on a brick wall with the word 'BREATHE' in huge colorful bubble letters, urban street setting, daylight photograph"
+  },
+  {
+    "id": "t033",
+    "category": "face",
+    "prompt": "Close-up portrait of a tattooed biker with a full beard and leather vest, stern expression, garage workshop background, hard direct flash lighting"
+  },
+  {
+    "id": "t034",
+    "category": "many_objects",
+    "prompt": "A sewing table flat lay with exactly fourteen distinct items: fabric scissors, a tomato pincushion, a yellow tape measure, a seam ripper, a jar of mismatched buttons, an embroidery hoop, a rotary cutter, a small travel iron, folded indigo denim, tissue pattern paper, a needle book, a lint roller, a seam gauge and a spool of red thread, overhead photograph"
+  },
+  {
+    "id": "t035",
+    "category": "fine_texture",
+    "prompt": "Extreme macro photograph of frost crystals forming fern-like patterns on a windowpane, backlit by cold morning sun, sharp crystalline detail"
+  },
+  {
+    "id": "t036",
+    "category": "flat_illustration",
+    "prompt": "Flat vector illustration of a cat sitting inside a cardboard box, bold geometric shapes, limited palette of exactly four colors, clean edges, no gradients, minimal poster style"
+  },
+  {
+    "id": "t037",
+    "category": "architecture",
+    "prompt": "Looking up inside a glass-domed Victorian greenhouse, tropical plants below and iron framework silhouetted against a bright sky, wide angle architectural photography"
+  },
+  {
+    "id": "t038",
+    "category": "food",
+    "prompt": "A stack of fluffy blueberry pancakes with melting butter and maple syrup dripping down the sides, a fork resting beside, bright cafe window light, food photography"
+  },
+  {
+    "id": "t039",
+    "category": "animal",
+    "prompt": "A green chameleon gripping a mossy branch, one eye rotated forward, rainforest bokeh background, macro wildlife photography"
+  },
+  {
+    "id": "t040",
+    "category": "text_rendering_small",
+    "prompt": "A station departure board reading 'PLATFORM 3 — 14:52' in amber dot-matrix text, motion-blurred commuters below, train station photograph"
+  },
+  {
+    "id": "t041",
+    "category": "hands",
+    "prompt": "Detailed photograph of an elderly woman's hands knitting with wooden needles and red yarn, an emerging pattern, cozy armchair setting, warm lamp light, macro lens"
+  },
+  {
+    "id": "t042",
+    "category": "crowd",
+    "prompt": "A huge crowd gathered in a city square for an outdoor film screening at dusk, blankets and folding chairs, a projector beam cutting through haze, elevated wide photograph"
+  },
+  {
+    "id": "t043",
+    "category": "product",
+    "prompt": "Studio product photograph of a woven rattan pendant lamp hanging against a plain white wall, warm bulb glow, soft shadow, lifestyle commercial photography"
+  },
+  {
+    "id": "t044",
+    "category": "painting_style",
+    "prompt": "A gouache painting of a rainy Parisian street with a lone figure under an umbrella, flattened perspective, muted pastel palette, visible paper grain"
+  },
+  {
+    "id": "t045",
+    "category": "pattern",
+    "prompt": "Seamless repeating textile pattern of small orange goldfish swimming among stylized waves on an indigo background, Japanese textile style, flat design"
+  },
+  {
+    "id": "t046",
+    "category": "action_scene",
+    "prompt": "A fencer mid-lunge at a competition, blade fully extended, mask and white uniform, dramatic arena lighting, frozen action sports photography"
+  },
+  {
+    "id": "t047",
+    "category": "landscape",
+    "prompt": "A field of colorful tulips in neat rows stretching to the horizon under a big spring sky, a traditional windmill in the distance, wide-angle landscape photography"
+  },
+  {
+    "id": "t048",
+    "category": "night_scene",
+    "prompt": "A campfire glowing in a dark forest clearing at night, sparks rising into the darkness, star-filled sky above, long exposure photograph"
+  },
+  {
+    "id": "t049",
+    "category": "water",
+    "prompt": "A single water droplet splashing into a still pool, crown splash frozen mid-air, macro high-speed photography, dark reflective background"
+  },
+  {
+    "id": "t050",
+    "category": "vehicle",
+    "prompt": "A yellow vintage camper van parked at a beach overlook at sunset, surfboard strapped to the roof, ocean behind, warm analog film photograph"
+  },
+  {
+    "id": "t051",
+    "category": "interior",
+    "prompt": "A cluttered artist's studio interior with easels, a paint-splattered floor, north-facing skylights and canvases stacked against the walls, wide angle interior photography"
+  },
+  {
+    "id": "t052",
+    "category": "sports",
+    "prompt": "An Olympic swimmer executing a flip turn at the pool wall, turbulent water frozen around her, lane ropes visible, underwater sports photography"
+  },
+  {
+    "id": "t053",
+    "category": "music",
+    "prompt": "A grand piano in an empty concert hall with the lid open, a single spotlight beam from above, dust motes floating in the light, moody photograph"
+  },
+  {
+    "id": "t054",
+    "category": "science",
+    "prompt": "A scientist in a cleanroom holding a silicon wafer that reflects rainbow colors, blurred equipment behind, shallow depth of field, science magazine photograph"
+  },
+  {
+    "id": "t055",
+    "category": "fantasy",
+    "prompt": "An elven library built inside a giant hollow tree, spiral bookshelves, glowing mushrooms and floating books, warm magical light, fantasy concept art"
+  },
+  {
+    "id": "t056",
+    "category": "winter",
+    "prompt": "An ice hotel room with a bed carved entirely from ice, blue accent lighting and translucent sculpted walls, winter travel photography"
+  },
+  {
+    "id": "t057",
+    "category": "desert",
+    "prompt": "A vast salt flat at dusk with a thin film of water creating perfect sky reflections, distant mountain silhouettes, minimalist desert photography"
+  },
+  {
+    "id": "t058",
+    "category": "ocean",
+    "prompt": "A whale's tail fluke diving in calm open ocean at sunset, golden light on the water, minimalist seascape photography"
+  },
+  {
+    "id": "t059",
+    "category": "city",
+    "prompt": "An aerial view of a dense old European city with terracotta rooftops and a river bend at golden hour, church spires rising above, wide cityscape photograph"
+  },
+  {
+    "id": "t060",
+    "category": "abstract",
+    "prompt": "Abstract geometric composition of overlapping translucent circles in primary colors on a white background, bauhaus style, flat digital art"
+  },
+  {
+    "id": "t061",
+    "category": "static_scene",
+    "prompt": "A quiet monastery cloister garden with a central stone well, arched walkways and tall cypress trees, soft afternoon light, photorealistic photograph"
+  },
+  {
+    "id": "t062",
+    "category": "text_rendering",
+    "prompt": "A vintage petrol station sign with 'GAS · OIL · SERVICE' in red and cream enamel lettering, rust patches, desert highway backdrop, daylight photograph"
+  },
+  {
+    "id": "t063",
+    "category": "face",
+    "prompt": "Portrait of an elderly Tibetan monk with a shaved head, deep wrinkles and maroon robes holding prayer beads, monastery courtyard background, natural light"
+  },
+  {
+    "id": "t064",
+    "category": "many_objects",
+    "prompt": "A picnic spread flat lay on a checkered blanket with exactly sixteen distinct items: a baguette, a wheel of brie, a bunch of grapes, cherry tomatoes, a watermelon wedge, two wine glasses, a corkscrew, a cloth napkin, a stack of paper plates, a cutlery set, a straw sunhat, a sunscreen bottle, a bluetooth speaker, a deck of cards, a potted succulent and a lemonade pitcher, overhead photograph"
+  },
+  {
+    "id": "t065",
+    "category": "fine_texture",
+    "prompt": "Extreme macro photograph of a lemon peel surface, dimpled oil glands and waxy texture revealed in raking light, sharp structural detail"
+  },
+  {
+    "id": "t066",
+    "category": "flat_illustration",
+    "prompt": "Flat vector illustration of a hot air balloon floating over rolling hills, bold geometric shapes, limited palette of exactly three colors, clean edges, no gradients, travel poster style"
+  },
+  {
+    "id": "t067",
+    "category": "architecture",
+    "prompt": "A modern timber-framed house cantilevered over a forested slope, floor-to-ceiling glass with warm interior glow at dusk, architectural photography"
+  },
+  {
+    "id": "t068",
+    "category": "food",
+    "prompt": "A wood-fired margherita pizza with a blistered crust, fresh basil and buffalo mozzarella on a wooden peel, restaurant kitchen background, food photography"
+  },
+  {
+    "id": "t069",
+    "category": "animal",
+    "prompt": "A family of meerkats standing sentinel on a termite mound at sunrise, alert upright postures, warm savanna light, wildlife photography"
+  },
+  {
+    "id": "t070",
+    "category": "text_rendering_small",
+    "prompt": "A letterpress business card reading 'A. MORROW — BOOKBINDER' in crisp serif type on cotton paper, a bone folder resting beside it, macro photograph"
+  },
+  {
+    "id": "t071",
+    "category": "hands",
+    "prompt": "Detailed photograph of a baker's hands scoring a round of dough with a lame, flour dust suspended in the air, bakery oven glow, macro lens"
+  },
+  {
+    "id": "t072",
+    "category": "crowd",
+    "prompt": "A packed rush-hour train carriage interior, standing passengers gripping overhead straps, slight motion blur, fluorescent lighting, documentary photograph"
+  },
+  {
+    "id": "t073",
+    "category": "product",
+    "prompt": "Studio product photograph of a clear glass teapot with a bamboo handle warmed by a single tea light, seamless white background, soft shadow, commercial photography"
+  },
+  {
+    "id": "t074",
+    "category": "painting_style",
+    "prompt": "A folk art painting of a rooster among flowering branches, flat naive perspective, bold outlined shapes, saturated tempera colors, visible wood panel grain"
+  },
+  {
+    "id": "t075",
+    "category": "pattern",
+    "prompt": "Seamless repeating pattern of overlapping scallop shells in blush pink and sage green, art nouveau style with flowing lines, flat design"
+  },
+  {
+    "id": "t076",
+    "category": "action_scene",
+    "prompt": "A ballet dancer mid-grand jete across a stage, skirt flared and feet fully pointed, dark theater background, single spotlight, action photograph"
+  },
+  {
+    "id": "t077",
+    "category": "landscape",
+    "prompt": "A boardwalk trail through a cypress swamp draped in Spanish moss, still black water reflections, morning fog, wide-angle landscape photography"
+  },
+  {
+    "id": "t078",
+    "category": "night_scene",
+    "prompt": "A rooftop bar at night overlooking a city skyline, string lights overhead, glasses on the counter, bokeh city lights below, long exposure photograph"
+  },
+  {
+    "id": "t079",
+    "category": "water",
+    "prompt": "A kayak gliding through a narrow mangrove tunnel at high tide, green light filtering through leaves, reflections on still water, nature photograph"
+  },
+  {
+    "id": "t080",
+    "category": "vehicle",
+    "prompt": "A restored 1960s pickup truck driving on a desert highway at sunset, a dust trail behind, warm backlight, cinematic photograph"
+  },
+  {
+    "id": "t081",
+    "category": "interior",
+    "prompt": "A narrow Parisian apartment kitchen with open shelves of copper pots, a marble counter and morning light through a small window, interior photography"
+  },
+  {
+    "id": "t082",
+    "category": "sports",
+    "prompt": "Two sumo wrestlers locked in bout at the initial charge, salt thrown into the air, packed arena background, professional sports photography"
+  },
+  {
+    "id": "t083",
+    "category": "music",
+    "prompt": "A vinyl record spinning on a turntable in a dim listening room, tonearm close-up, warm lamp glow, shallow depth of field, music photography"
+  },
+  {
+    "id": "t084",
+    "category": "science",
+    "prompt": "A rocket on a launchpad at dawn venting white vapor, floodlights cutting through mist, long lens science photograph"
+  },
+  {
+    "id": "t085",
+    "category": "fantasy",
+    "prompt": "An underwater merfolk city built into a coral cathedral, glowing windows and swimming citizens, rays of light from the surface above, epic fantasy digital art"
+  },
+  {
+    "id": "t086",
+    "category": "winter",
+    "prompt": "A team of huskies pulling a sled through a snowy forest trail at blue hour, musher in a parka, snow spray behind the runners, action winter photography"
+  },
+  {
+    "id": "t087",
+    "category": "desert",
+    "prompt": "A natural sandstone rock arch glowing red at sunset in a canyon desert, layered rock strata, minimalist desert photography"
+  },
+  {
+    "id": "t088",
+    "category": "ocean",
+    "prompt": "A massive wave curling over a reef with a surfer tucked inside the barrel, spray backlit by sunlight, telephoto ocean photography"
+  },
+  {
+    "id": "t089",
+    "category": "city",
+    "prompt": "An elevated train curving between glass skyscrapers at rush hour, towers reflecting the sunset, slight motion blur, city photography"
+  },
+  {
+    "id": "t090",
+    "category": "abstract",
+    "prompt": "Abstract paper collage of torn geometric shapes in mustard, navy and cream, layered with visible fibers and soft shadows, photographed flat"
+  },
+  {
+    "id": "t091",
+    "category": "static_scene",
+    "prompt": "A rustic wooden pier extending into a calm lake at sunrise, a single rowboat tied at the end, mist drifting over the water, photorealistic photograph"
+  },
+  {
+    "id": "t092",
+    "category": "text_rendering",
+    "prompt": "A pub hanging sign with 'THE COPPER KETTLE' painted in gold serif letters on dark green wood, wrought iron bracket, overcast street, photograph"
+  },
+  {
+    "id": "t093",
+    "category": "face",
+    "prompt": "Portrait of a young woman with dark skin and short platinum blonde hair, bold red lipstick, dramatic side lighting, high fashion photography"
+  },
+  {
+    "id": "t094",
+    "category": "many_objects",
+    "prompt": "A bartender's station flat lay with exactly thirteen distinct items: cocktail shaker, jigger, bar spoon, hawthorne strainer, muddler, citrus press, bottle of bitters, lime wheel, bowl of sugar cubes, folded napkins, cocktail picks, a small smoking torch and an ice bucket, overhead photograph"
+  },
+  {
+    "id": "t095",
+    "category": "fine_texture",
+    "prompt": "Extreme macro photograph of blue jeans denim weave, individual cotton threads and indigo dye variation, raking light, sharp textile detail"
+  },
+  {
+    "id": "t096",
+    "category": "flat_illustration",
+    "prompt": "Flat vector illustration of an octopus wearing a sailor hat, bold geometric shapes, limited palette of exactly two colors, clean edges, no gradients, children's book style"
+  },
+  {
+    "id": "t097",
+    "category": "architecture",
+    "prompt": "A modern concrete chapel with a triangular roof and a cross-shaped skylight, minimalist surrounding landscape, dramatic interior shadows, architectural photography"
+  },
+  {
+    "id": "t098",
+    "category": "food",
+    "prompt": "A traditional English afternoon tea spread with finger sandwiches, scones with clotted cream and jam on a tiered stand, floral teacups, garden party light, food photography"
+  },
+  {
+    "id": "t099",
+    "category": "animal",
+    "prompt": "A red panda climbing down a mossy tree trunk, bushy striped tail, bamboo forest background, soft diffused light, wildlife photography"
+  },
+  {
+    "id": "t100",
+    "category": "text_rendering_small",
+    "prompt": "A printed boarding pass reading 'SEAT 14A — GATE 22' in clean sans-serif type resting on an airplane tray table, corner of a window visible, travel photograph"
+  }
+]
