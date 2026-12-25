@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffusion-cache-manager"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Experimental shared resource management for diffusion feature caches"
+
+# The bench lives in bench/ and runs directly (python -m unittest discover
+# -s bench); the project installs no packages, so it does not depend on src/
+# (which is being removed). Bench dependencies are pinned in
+# bench/requirements.txt and installed by .github/workflows/cpu.yml.
+[tool.setuptools]
+packages = []

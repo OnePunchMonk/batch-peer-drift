@@ -1,0 +1,38 @@
+{
+  "variant": "dev",
+  "smoke": false,
+  "threshold": 0.12,
+  "max_warmup_steps": 8,
+  "batch_size": 4,
+  "compositions": 3,
+  "composition_seed": 20240601,
+  "seeds": [
+    0,
+    1
+  ],
+  "steps": 28,
+  "guidance": 3.5,
+  "height": 1024,
+  "width": 1024,
+  "device": "cuda",
+  "revisions": {
+    "model": {
+      "repo": "black-forest-labs/FLUX.1-dev",
+      "revision": "45d95c497444bbaebe766e1528792fc9158c0c3a"
+    },
+    "lora": null
+  },
+  "versions": {
+    "python": "3.11.12",
+    "torch": "2.7.1+cu126",
+    "diffusers": "0.36.0",
+    "transformers": "4.57.6",
+    "cache_dit": "1.5.1"
+  },
+  "gpu_name": "NVIDIA H100 80GB HBM3",
+  "prompts_sha256": "28a47bbb7c5ef589d024f195d1297e034cbdeb1c0ba7b878a3d5c0367b358934",
+  "arms": [
+    "A"
+  ],
+  "reset_every_call": true
+}

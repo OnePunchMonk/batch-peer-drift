@@ -1,0 +1,19 @@
+# Pinned deps for the CPU bench tests (mirrors modal_app.PINNED_DEPS).
+# CI installs CPU torch/torchvision first from the pytorch CPU index; the
+# pins below are then already satisfied (2.7.1+cpu matches ==2.7.1 per
+# PEP 440 local-version matching), so no CUDA wheels are pulled.
+torch==2.7.1
+diffusers==0.36.0          # cache-dit 1.5.1 requires diffusers>=0.36.0
+transformers>=4.55.2,<5    # cache-dit 1.5.1 requires transformers>=4.55.2
+cache-dit==1.5.1
+peft==0.17.1               # LoRA loading
+lpips==0.1.4
+# transitive: constrained, not over-pinned
+torchvision>=0.22.1,<0.23  # matches torch 2.7.1
+accelerate>=1.0.0
+huggingface_hub>=0.34.0
+safetensors>=0.5.0
+sentencepiece==0.2.0       # newer builds need protobuf>=7
+protobuf<6
+pillow>=11.0.0
+numpy>=2.0.0

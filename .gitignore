@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+artifacts/
+weights/
+*.safetensors
+*.pt
+*.mp4

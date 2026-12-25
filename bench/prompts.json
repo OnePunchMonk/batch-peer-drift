@@ -1,0 +1,82 @@
+[
+  {
+    "id": "p01",
+    "category": "static_scene",
+    "prompt": "A serene Japanese zen garden at dawn, perfectly raked gravel patterns around three mossy stones, a single red maple tree, soft ground mist, photorealistic, 50mm lens"
+  },
+  {
+    "id": "p02",
+    "category": "text_rendering",
+    "prompt": "A vintage storefront at night, a gold neon sign clearly reading 'GRAND OPENING 1962' in cursive script above a brick wall, wet street reflections, cinematic photograph"
+  },
+  {
+    "id": "p03",
+    "category": "face",
+    "prompt": "Close-up portrait of an elderly fisherman with deeply weathered skin, pale blue eyes and a white stubble beard, golden hour side light, shot on an 85mm f/1.4 lens, shallow depth of field"
+  },
+  {
+    "id": "p04",
+    "category": "many_objects",
+    "prompt": "A cluttered antique writing desk overhead view with exactly twenty distinct objects: brass compass, glass inkwell, silver pocket watch, three sealed letters, magnifying glass, wax seal stamp, leather notebook, fountain pen, spectaccles, keyring with four keys, small brass bell, wooden ruler, red apple, ceramic mug, folded map, candle, matchbox, thimble, dice pair and a dried flower"
+  },
+  {
+    "id": "p05",
+    "category": "fine_texture",
+    "prompt": "Extreme macro photograph of a blue morpho butterfly wing, individual iridescent scales visible in structural color detail, deep focus stacking, scientific photography"
+  },
+  {
+    "id": "p06",
+    "category": "flat_illustration",
+    "prompt": "Flat vector illustration of a mountain landscape at sunset, bold geometric shapes, limited palette of exactly five colors, clean edges, no gradients, poster style"
+  },
+  {
+    "id": "p07",
+    "category": "architecture",
+    "prompt": "Brutalist concrete museum interior, a single dramatic skylight beam cutting across board-formed concrete walls, one visitor silhouette for scale, wide angle photograph"
+  },
+  {
+    "id": "p08",
+    "category": "food",
+    "prompt": "Overhead shot of a rustic Italian table with handmade tagliatelle pasta, fresh basil leaves, halved san marzano tomatoes, scattered flour dust and a glass of red wine, natural window light, food photography"
+  },
+  {
+    "id": "p09",
+    "category": "animal",
+    "prompt": "A red fox kit standing in deep fresh snow, looking directly at the camera with ears perked, shallow depth of field, soft overcast light, wildlife photography"
+  },
+  {
+    "id": "p10",
+    "category": "text_rendering_small",
+    "prompt": "A handwritten recipe card on a wooden kitchen table, the title 'Apple Pie' written in clear cursive at the top, an ingredients list below with legible handwriting, a cinnamon stick and two whole apples beside the card, warm photograph"
+  },
+  {
+    "id": "p11",
+    "category": "hands",
+    "prompt": "Detailed photograph of a watchmaker's hands repairing a mechanical wristwatch with fine tweezers under a loupe, tiny gears and springs on a green mat, warm desk lamp light, macro lens"
+  },
+  {
+    "id": "p12",
+    "category": "crowd",
+    "prompt": "A busy Tokyo scramble crossing at night seen from above, hundreds of pedestrians with transparent umbrellas, neon sign reflections on wet asphalt, long exposure light trails, cyberpunk atmosphere"
+  },
+  {
+    "id": "p13",
+    "category": "product",
+    "prompt": "Studio product photograph of a matte black ceramic coffee mug with a thin gold rim on a seamless light gray background, soft diffused shadow to the right, minimalist commercial photography"
+  },
+  {
+    "id": "p14",
+    "category": "painting_style",
+    "prompt": "A lighthouse on a rocky cliff during a thunderstorm, huge dramatic cumulonimbus clouds, lightning striking the sea, thick visible oil paint brushstrokes, impasto style painting"
+  },
+  {
+    "id": "p15",
+    "category": "pattern",
+    "prompt": "Seamless ornamental tile pattern of interlocking eight-pointed geometric stars, teal and gold color scheme, perfectly symmetrical repeating motif, flat design"
+  },
+  {
+    "id": "p16",
+    "category": "action_scene",
+    "prompt": "A child in a bright yellow raincoat and red boots jumping over a puddle, water droplets frozen mid-air in a perfect arc, candid street photography, overcast city day"
+  }
+]
