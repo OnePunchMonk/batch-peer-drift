@@ -3,6 +3,7 @@
 | name | model | steps | step tested | blocks |
 |---|---|---|---|---|
 | krea2 | krea/Krea-2-Turbo | 8 | 4 (0-based) | transformer.transformer_blocks |
+| zimage | Tongyi-MAI/Z-Image-Turbo | 8 | 4 (0-based) | transformer.layers |
 | ideogram | ideogram-ai/Ideogram-4.6-dev | 12 | 6 (0-based) | transformer.layers |
 
 1024px, batch 1, H100, warmup 2, F1B0, guidance: Krea Turbo 0.0 (passed; its pipeline
@@ -26,3 +27,6 @@ and how many scores fall below 0.12.
 Invalid run if: any C image differs from A by LPIPS > 0.001; any S call did not skip
 exactly the tested step; any score missing.
 Licences are restrictive: publish metrics only, no images.
+
+zimage row added 26 Dec, after the krea2 and ideogram results and before any zimage
+run, with the same pass rule and guidance 0.0.

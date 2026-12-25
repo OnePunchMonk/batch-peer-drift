@@ -44,14 +44,17 @@ Loss is LPIPS to the uncached image added by skipping step 4, averaged over all 
 - The fixed cut-off (`diff > 0.1187`) was chosen on the first Turbo run only.
 - Tested for one middle step per model. This is not a general rule about cache gates.
 
-The same ranking test on two other models (12-step Ideogram 4.6 at step 6, 8-step Krea 2 Turbo at step 4), skipping 32 of 64:
+The same ranking test on three other models (8-step Z-Image Turbo and Krea 2 Turbo at step 4, 12-step Ideogram 4.6 at step 6), skipping 32 of 64:
 
 | Model | Lowest change | Random | Flipped | Result |
 |---|---|---|---|---|
+| Z-Image Turbo | 0.026 | 0.020 | 0.014 | passes, 95% CI of the gap excludes zero |
 | Ideogram 4.6 | 0.0059 | 0.0049 | 0.0039 | passes, weak: 95% CI of the gap includes zero and the losses are tiny |
 | Krea 2 Turbo | 0.021 | 0.022 | 0.023 | **fails**: change does not predict loss (Spearman 0.11) |
 
-All Ideogram scores were below 0.12, so the default threshold would skip every request there; using the flipped rule would need its own cut-off.
+All Ideogram scores were below 0.12 and all Z-Image scores were above it, so the default threshold treats every request alike at that step. These are ranking results; using the flipped rule on either would need its own cut-off.
+
+**Prompt set caveat.** All five setups used the same 32 LLM-written English prompts with 2 seeds, so they are not independent evidence, and the effective sample is closer to 32 than 64 because the score depends mostly on the prompt. Only the Turbo result was repeated on new prompts.
 
 Details: [alloc](experiments/alloc/PREREG.md), [replication and cut-off](experiments/cutoff/PREREG.md), [other models](experiments/models/PREREG.md).
 
@@ -89,4 +92,4 @@ Set `BENCH_TIMEOUT` (seconds) to cap GPU spend. Harness details: [bench/SPEC.md]
 
 ## Credits
 
-Built on [cache-dit](https://github.com/vipshop/cache-dit) (Apache-2.0); `steps_mask_from_bins` in `bench/bench_common.py` mirrors its step-mask function for testing. Images are generated with [FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) under its non-commercial license. The 8-step LoRAs are [FLUX.1-Turbo-Alpha](https://huggingface.co/alimama-creative/FLUX.1-Turbo-Alpha) and [Hyper-SD](https://huggingface.co/ByteDance/Hyper-SD). [Ideogram 4.6](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) and [Krea 2 Turbo](https://huggingface.co/krea/Krea-2-Turbo) have their own restrictive licenses; only metrics from them are published here. Code is MIT licensed; see [LICENSE](LICENSE).
+Built on [cache-dit](https://github.com/vipshop/cache-dit) (Apache-2.0); `steps_mask_from_bins` in `bench/bench_common.py` mirrors its step-mask function for testing. Images are generated with [FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) under its non-commercial license. The 8-step LoRAs are [FLUX.1-Turbo-Alpha](https://huggingface.co/alimama-creative/FLUX.1-Turbo-Alpha) and [Hyper-SD](https://huggingface.co/ByteDance/Hyper-SD). [Ideogram 4.6](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) and [Krea 2 Turbo](https://huggingface.co/krea/Krea-2-Turbo) have their own restrictive licenses; only metrics from them are published here. [Z-Image Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) is Apache-2.0. Code is MIT licensed; see [LICENSE](LICENSE).

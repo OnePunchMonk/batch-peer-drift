@@ -142,6 +142,15 @@ MODELS = {
         "step": 4,                     # 0-based tested step
         "blocks_attr": "transformer_blocks",  # pipe.transformer.transformer_blocks
     },
+    "zimage": {
+        "repo": "Tongyi-MAI/Z-Image-Turbo",
+        "pipeline_class": "ZImagePipeline",
+        # default is 5.0 (CFG); Turbo runs without it
+        "call_kwargs": {"guidance_scale": 0.0},
+        "steps": 8,
+        "step": 4,
+        "blocks_attr": "layers",
+    },
     "ideogram": {
         "repo": "ideogram-ai/Ideogram-4.6-dev",
         "pipeline_class": "Ideogram46Pipeline",
@@ -901,7 +910,8 @@ def run_models(model="krea2", smoke=False):
                         "prompt": s["prompt"],
                         "num_steps": STEPS,
                         # pipeline default guidance (not passed); recorded
-                        "guidance_scale": guidance_default,
+                        "guidance_scale": spec.get("call_kwargs", {}).get(
+                            "guidance_scale", guidance_default),
                         "height": HEIGHT,
                         "width": WIDTH,
                         "batch_size": 1,
