@@ -1,0 +1,1124 @@
+{
+  "experiment": "models-krea2",
+  "config": {
+    "experiment": "models-krea2",
+    "model": "krea2",
+    "repo": "krea/Krea-2-Turbo",
+    "pipeline_class": "Krea2Pipeline",
+    "smoke": false,
+    "steps": 8,
+    "step": 4,
+    "warmup": 2,
+    "c_threshold": 1e-12,
+    "k": 32,
+    "height": 1024,
+    "width": 1024,
+    "batch_size": 1,
+    "seeds": [
+      0,
+      1
+    ],
+    "blocks_attr": "transformer_blocks",
+    "forward_pattern": "Pattern_3",
+    "call_kwargs": {
+      "guidance_scale": 0.0
+    },
+    "prompts_sha256": "5a7680419d1796deec5b1a94453e552c321f8f3f2e8d2bd8f35c34c68e3b221e",
+    "versions": {
+      "python": "3.12.10",
+      "torch": "2.8.0+cu128",
+      "diffusers": "0.44.0.dev0",
+      "transformers": "5.27.1",
+      "cache_dit": "1.5.11"
+    },
+    "revisions": {
+      "model": {
+        "repo": "krea/Krea-2-Turbo",
+        "revision": "98e0fe118d17c9e3547fbb2e25acdbae2cadf7c7"
+      }
+    },
+    "gpu_name": "NVIDIA H100 80GB HBM3",
+    "guidance_scale_default": 4.5,
+    "pipeline_call_signature": "(prompt: str | list[str] | None = None, negative_prompt: str | list[str] | None = None, height: int = 1024, width: int = 1024, num_inference_steps: int = 28, sigmas: list[float] | None = None, guidance_scale: float = 4.5, num_images_per_prompt: int = 1, generator: torch._C.Generator | list[torch._C.Generator] | None = None, latents: torch.Tensor | None = None, prompt_embeds: torch.Tensor | None = None, prompt_embeds_mask: torch.Tensor | None = None, negative_prompt_embeds: torch.Tensor | None = None, negative_prompt_embeds_mask: torch.Tensor | None = None, output_type: str | None = 'pil', return_dict: bool = True, callback_on_step_end: Optional[Callable[[int, int, dict], NoneType]] = None, callback_on_step_end_tensor_inputs: list[str] = ['latents'], attention_kwargs: dict[str, typing.Any] | None = None, max_sequence_length: int = 512) -> diffusers.pipelines.krea2.pipeline_output.Krea2PipelineOutput | tuple",
+    "n_blocks": 28,
+    "results_dir": "/cache/results/models-krea2",
+    "n_boot": 2000,
+    "bootstrap_seed": 0
+  },
+  "n_samples": 64,
+  "run_valid": true,
+  "validity_failures": [],
+  "spearman_score_vs_cost": 0.10887110680447534,
+  "score_below_threshold": 0.12,
+  "n_scores_below_threshold": 62,
+  "verdict": {
+    "verdict": "FAIL",
+    "k": 32,
+    "n": 64,
+    "low_loss": 0.02112896673497744,
+    "high_loss": 0.022752064305677777,
+    "random_loss": 0.021940515520327608,
+    "condition_1_high_le_factor_low": {
+      "factor": 0.85,
+      "holds": false,
+      "high": 0.022752064305677777,
+      "bound": 0.017959621724730822
+    },
+    "condition_2_high_le_factor_random": {
+      "factor": 0.95,
+      "holds": false,
+      "high": 0.022752064305677777,
+      "bound": 0.020843489744311227
+    }
+  },
+  "verdict_skipped": false,
+  "losses": {
+    "low": 0.02112896673497744,
+    "high": 0.022752064305677777,
+    "random": 0.021940515520327608,
+    "mean_cost": 0.043881031040655216
+  },
+  "skip_sets": {
+    "low": [
+      "q25-s0",
+      "q25-s1",
+      "q01-s1",
+      "q09-s1",
+      "q01-s0",
+      "q17-s0",
+      "q17-s1",
+      "q09-s0",
+      "q30-s1",
+      "q32-s0",
+      "q26-s0",
+      "q05-s0",
+      "q13-s1",
+      "q29-s0",
+      "q03-s0",
+      "q21-s0",
+      "q16-s1",
+      "q27-s1",
+      "q12-s1",
+      "q27-s0",
+      "q02-s0",
+      "q24-s1",
+      "q29-s1",
+      "q03-s1",
+      "q16-s0",
+      "q21-s1",
+      "q07-s1",
+      "q24-s0",
+      "q05-s1",
+      "q08-s0",
+      "q08-s1",
+      "q07-s0"
+    ],
+    "high": [
+      "q14-s0",
+      "q14-s1",
+      "q31-s0",
+      "q28-s0",
+      "q31-s1",
+      "q12-s0",
+      "q22-s0",
+      "q15-s1",
+      "q15-s0",
+      "q28-s1",
+      "q11-s1",
+      "q22-s1",
+      "q06-s0",
+      "q11-s0",
+      "q10-s1",
+      "q20-s0",
+      "q10-s0",
+      "q23-s0",
+      "q23-s1",
+      "q18-s0",
+      "q04-s0",
+      "q19-s0",
+      "q26-s1",
+      "q06-s1",
+      "q20-s1",
+      "q18-s1",
+      "q32-s1",
+      "q30-s0",
+      "q04-s1",
+      "q19-s1",
+      "q13-s0",
+      "q02-s1"
+    ]
+  },
+  "bootstrap_high_minus_low": {
+    "statistic": "high - low (fixed k)",
+    "k": 32,
+    "point": 0.0016230975707003381,
+    "lo": -0.007566088213025068,
+    "hi": 0.009893480328173606,
+    "n_boot": 2000,
+    "seed": 0,
+    "alpha": 0.05,
+    "n_clusters": 32
+  },
+  "per_sample": [
+    {
+      "sample_id": "q01-s0",
+      "prompt_id": "q01",
+      "seed": 0,
+      "score": 0.10294117647058823,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.02362513728439808,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q01-s1",
+      "prompt_id": "q01",
+      "seed": 1,
+      "score": 0.10182926829268292,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.02854597009718418,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q02-s0",
+      "prompt_id": "q02",
+      "seed": 0,
+      "score": 0.105625,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.02091597579419613,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q02-s1",
+      "prompt_id": "q02",
+      "seed": 1,
+      "score": 0.106875,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.021434204652905464,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q03-s0",
+      "prompt_id": "q03",
+      "seed": 0,
+      "score": 0.10529556650246305,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.035191379487514496,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q03-s1",
+      "prompt_id": "q03",
+      "seed": 1,
+      "score": 0.10591133004926108,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.036017969250679016,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q04-s0",
+      "prompt_id": "q04",
+      "seed": 0,
+      "score": 0.10945273631840796,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.06847839057445526,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q04-s1",
+      "prompt_id": "q04",
+      "seed": 1,
+      "score": 0.1075,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.09632030874490738,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q05-s0",
+      "prompt_id": "q05",
+      "seed": 0,
+      "score": 0.10509950248756218,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.06822044402360916,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q05-s1",
+      "prompt_id": "q05",
+      "seed": 1,
+      "score": 0.10643564356435643,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.06274104863405228,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q06-s0",
+      "prompt_id": "q06",
+      "seed": 0,
+      "score": 0.11097560975609756,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.006881815381348133,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q06-s1",
+      "prompt_id": "q06",
+      "seed": 1,
+      "score": 0.10861650485436893,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.002172900130972266,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q07-s0",
+      "prompt_id": "q07",
+      "seed": 0,
+      "score": 0.10669191919191919,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.05614154785871506,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q07-s1",
+      "prompt_id": "q07",
+      "seed": 1,
+      "score": 0.10615577889447236,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.0769428163766861,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q08-s0",
+      "prompt_id": "q08",
+      "seed": 0,
+      "score": 0.10652709359605911,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.02809734269976616,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q08-s1",
+      "prompt_id": "q08",
+      "seed": 1,
+      "score": 0.10652709359605911,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.04080000892281532,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q09-s0",
+      "prompt_id": "q09",
+      "seed": 0,
+      "score": 0.10323383084577115,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.04619818180799484,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q09-s1",
+      "prompt_id": "q09",
+      "seed": 1,
+      "score": 0.10261194029850747,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.03753792494535446,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q10-s0",
+      "prompt_id": "q10",
+      "seed": 0,
+      "score": 0.10975609756097561,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.0186068844050169,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q10-s1",
+      "prompt_id": "q10",
+      "seed": 1,
+      "score": 0.11029411764705882,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.019511781632900238,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q11-s0",
+      "prompt_id": "q11",
+      "seed": 0,
+      "score": 0.11069651741293532,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.0873039960861206,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q11-s1",
+      "prompt_id": "q11",
+      "seed": 1,
+      "score": 0.111875,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.0715000331401825,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q12-s0",
+      "prompt_id": "q12",
+      "seed": 0,
+      "score": 0.11525229357798165,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.006610624026507139,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q12-s1",
+      "prompt_id": "q12",
+      "seed": 1,
+      "score": 0.10558252427184465,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.005269327200949192,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q13-s0",
+      "prompt_id": "q13",
+      "seed": 0,
+      "score": 0.10705445544554455,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.11323409527540207,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q13-s1",
+      "prompt_id": "q13",
+      "seed": 1,
+      "score": 0.10509950248756218,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.13781967759132385,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q14-s0",
+      "prompt_id": "q14",
+      "seed": 0,
+      "score": 0.1391025641025641,
+      "below_threshold": false,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.0210844986140728,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q14-s1",
+      "prompt_id": "q14",
+      "seed": 1,
+      "score": 0.13630653266331658,
+      "below_threshold": false,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.003989353310316801,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q15-s0",
+      "prompt_id": "q15",
+      "seed": 0,
+      "score": 0.11300505050505051,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.03555458039045334,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q15-s1",
+      "prompt_id": "q15",
+      "seed": 1,
+      "score": 0.11421319796954314,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.038283564150333405,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q16-s0",
+      "prompt_id": "q16",
+      "seed": 0,
+      "score": 0.10600490196078431,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.032185062766075134,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q16-s1",
+      "prompt_id": "q16",
+      "seed": 1,
+      "score": 0.1053921568627451,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.037422578781843185,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q17-s0",
+      "prompt_id": "q17",
+      "seed": 0,
+      "score": 0.103125,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.06160880997776985,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q17-s1",
+      "prompt_id": "q17",
+      "seed": 1,
+      "score": 0.103125,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.034358564764261246,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q18-s0",
+      "prompt_id": "q18",
+      "seed": 0,
+      "score": 0.10952970297029703,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.04532074183225632,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q18-s1",
+      "prompt_id": "q18",
+      "seed": 1,
+      "score": 0.10829207920792079,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.03968006744980812,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q19-s0",
+      "prompt_id": "q19",
+      "seed": 0,
+      "score": 0.1092964824120603,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.03861963003873825,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q19-s1",
+      "prompt_id": "q19",
+      "seed": 1,
+      "score": 0.10741206030150753,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.03599417582154274,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q20-s0",
+      "prompt_id": "q20",
+      "seed": 0,
+      "score": 0.10977157360406091,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.04781253635883331,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q20-s1",
+      "prompt_id": "q20",
+      "seed": 1,
+      "score": 0.10858585858585859,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.02397986501455307,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q21-s0",
+      "prompt_id": "q21",
+      "seed": 0,
+      "score": 0.10529556650246305,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.00598407257348299,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q21-s1",
+      "prompt_id": "q21",
+      "seed": 1,
+      "score": 0.10600490196078431,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.024198628962039948,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q22-s0",
+      "prompt_id": "q22",
+      "seed": 0,
+      "score": 0.11473429951690821,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.07220403850078583,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q22-s1",
+      "prompt_id": "q22",
+      "seed": 1,
+      "score": 0.11171497584541062,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.06629309058189392,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q23-s0",
+      "prompt_id": "q23",
+      "seed": 0,
+      "score": 0.10960591133004927,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.02772659622132778,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q23-s1",
+      "prompt_id": "q23",
+      "seed": 1,
+      "score": 0.10960591133004927,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.036097873002290726,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q24-s0",
+      "prompt_id": "q24",
+      "seed": 0,
+      "score": 0.10634328358208955,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.09012295305728912,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q24-s1",
+      "prompt_id": "q24",
+      "seed": 1,
+      "score": 0.10572139303482588,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.07919527590274811,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q25-s0",
+      "prompt_id": "q25",
+      "seed": 0,
+      "score": 0.10133495145631068,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.017462512478232384,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q25-s1",
+      "prompt_id": "q25",
+      "seed": 1,
+      "score": 0.10133495145631068,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.023113200441002846,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q26-s0",
+      "prompt_id": "q26",
+      "seed": 0,
+      "score": 0.10507246376811594,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.043384578078985214,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q26-s1",
+      "prompt_id": "q26",
+      "seed": 1,
+      "score": 0.10869565217391304,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.021856019273400307,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q27-s0",
+      "prompt_id": "q27",
+      "seed": 0,
+      "score": 0.10558252427184465,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.0599106103181839,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q27-s1",
+      "prompt_id": "q27",
+      "seed": 1,
+      "score": 0.1053921568627451,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.03067168779671192,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q28-s0",
+      "prompt_id": "q28",
+      "seed": 0,
+      "score": 0.11629353233830846,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.0924430638551712,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q28-s1",
+      "prompt_id": "q28",
+      "seed": 1,
+      "score": 0.11256218905472637,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.10625116527080536,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q29-s0",
+      "prompt_id": "q29",
+      "seed": 0,
+      "score": 0.1051980198019802,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.02178114652633667,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q29-s1",
+      "prompt_id": "q29",
+      "seed": 1,
+      "score": 0.10581683168316831,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.01938716322183609,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q30-s0",
+      "prompt_id": "q30",
+      "seed": 0,
+      "score": 0.10775862068965517,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.042581912130117416,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q30-s1",
+      "prompt_id": "q30",
+      "seed": 1,
+      "score": 0.10334158415841584,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.020520370453596115,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q31-s0",
+      "prompt_id": "q31",
+      "seed": 0,
+      "score": 0.11666666666666667,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.04860905930399895,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q31-s1",
+      "prompt_id": "q31",
+      "seed": 1,
+      "score": 0.11533505154639176,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.05172275751829147,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    },
+    {
+      "sample_id": "q32-s0",
+      "prompt_id": "q32",
+      "seed": 0,
+      "score": 0.10489949748743718,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.04688190296292305,
+      "lpips_c_a": 0.0,
+      "low_skip": true,
+      "high_skip": false
+    },
+    {
+      "sample_id": "q32-s1",
+      "prompt_id": "q32",
+      "seed": 1,
+      "score": 0.10804020100502512,
+      "below_threshold": true,
+      "c_skipped": [],
+      "s_skipped": [
+        4
+      ],
+      "cost": 0.04797249287366867,
+      "lpips_c_a": 0.0,
+      "low_skip": false,
+      "high_skip": true
+    }
+  ]
+}

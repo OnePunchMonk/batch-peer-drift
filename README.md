@@ -42,9 +42,18 @@ Loss is LPIPS to the uncached image added by skipping step 4, averaged over all 
 
 - The gap is large on Turbo and smaller on Hyper (about 20% lower loss).
 - The fixed cut-off (`diff > 0.1187`) was chosen on the first Turbo run only.
-- Tested for one step, two LoRAs on one base model. This is not a general rule about cache gates.
+- Tested for one middle step per model. This is not a general rule about cache gates.
 
-Details: [alloc](experiments/alloc/PREREG.md), [replication and cut-off](experiments/cutoff/PREREG.md).
+The same ranking test on two other models (12-step Ideogram 4.6 at step 6, 8-step Krea 2 Turbo at step 4), skipping 32 of 64:
+
+| Model | Lowest change | Random | Flipped | Result |
+|---|---|---|---|---|
+| Ideogram 4.6 | 0.0059 | 0.0049 | 0.0039 | passes, weak: 95% CI of the gap includes zero and the losses are tiny |
+| Krea 2 Turbo | 0.021 | 0.022 | 0.023 | **fails**: change does not predict loss (Spearman 0.11) |
+
+All Ideogram scores were below 0.12, so the default threshold would skip every request there; using the flipped rule would need its own cut-off.
+
+Details: [alloc](experiments/alloc/PREREG.md), [replication and cut-off](experiments/cutoff/PREREG.md), [other models](experiments/models/PREREG.md).
 
 ## A fidelity bound for one setting
 
@@ -80,4 +89,4 @@ Set `BENCH_TIMEOUT` (seconds) to cap GPU spend. Harness details: [bench/SPEC.md]
 
 ## Credits
 
-Built on [cache-dit](https://github.com/vipshop/cache-dit) (Apache-2.0); `steps_mask_from_bins` in `bench/bench_common.py` mirrors its step-mask function for testing. Images are generated with [FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) under its non-commercial license. The 8-step LoRAs are [FLUX.1-Turbo-Alpha](https://huggingface.co/alimama-creative/FLUX.1-Turbo-Alpha) and [Hyper-SD](https://huggingface.co/ByteDance/Hyper-SD). Code is MIT licensed; see [LICENSE](LICENSE).
+Built on [cache-dit](https://github.com/vipshop/cache-dit) (Apache-2.0); `steps_mask_from_bins` in `bench/bench_common.py` mirrors its step-mask function for testing. Images are generated with [FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) under its non-commercial license. The 8-step LoRAs are [FLUX.1-Turbo-Alpha](https://huggingface.co/alimama-creative/FLUX.1-Turbo-Alpha) and [Hyper-SD](https://huggingface.co/ByteDance/Hyper-SD). [Ideogram 4.6](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) and [Krea 2 Turbo](https://huggingface.co/krea/Krea-2-Turbo) have their own restrictive licenses; only metrics from them are published here. Code is MIT licensed; see [LICENSE](LICENSE).
