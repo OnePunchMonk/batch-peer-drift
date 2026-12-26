@@ -1,0 +1,502 @@
+[
+ {
+  "id": "u001",
+  "category": "World Knowledge",
+  "prompt": "the Sydney Opera House with the Eiffel tower sitting on the right, and Mount Everest rising above"
+ },
+ {
+  "id": "u002",
+  "category": "People",
+  "prompt": "a girl diving into a pool"
+ },
+ {
+  "id": "u003",
+  "category": "Food & Beverage",
+  "prompt": "orange jello in the shape of a man"
+ },
+ {
+  "id": "u004",
+  "category": "Artifacts",
+  "prompt": "a yellow wall with the word KA-BOOM on it"
+ },
+ {
+  "id": "u005",
+  "category": "Artifacts",
+  "prompt": "a book"
+ },
+ {
+  "id": "u006",
+  "category": "People",
+  "prompt": "The old man the boat."
+ },
+ {
+  "id": "u007",
+  "category": "Artifacts",
+  "prompt": "a yellow diamond-shaped sign with a puma silhouette"
+ },
+ {
+  "id": "u008",
+  "category": "Illustrations",
+  "prompt": "ten triangles and five squares on a black background"
+ },
+ {
+  "id": "u009",
+  "category": "People",
+  "prompt": "a man chasing a horse"
+ },
+ {
+  "id": "u010",
+  "category": "Outdoor Scenes",
+  "prompt": "a grand piano next to the net of a tennis court"
+ },
+ {
+  "id": "u011",
+  "category": "Produce & Plants",
+  "prompt": "a pineapple"
+ },
+ {
+  "id": "u012",
+  "category": "Food & Beverage",
+  "prompt": "A table full of food. There is a plate of chicken rice, a bowl of bak chor mee, and a bowl of laksa."
+ },
+ {
+  "id": "u013",
+  "category": "Animals",
+  "prompt": "an elephant"
+ },
+ {
+  "id": "u014",
+  "category": "Vehicles",
+  "prompt": "a subway train in an empty station"
+ },
+ {
+  "id": "u015",
+  "category": "Food & Beverage",
+  "prompt": "a roast turkey on the table"
+ },
+ {
+  "id": "u016",
+  "category": "Artifacts",
+  "prompt": "the saying 'do unto others as they would do unto you' written on a white background"
+ },
+ {
+  "id": "u017",
+  "category": "Artifacts",
+  "prompt": "a teapot"
+ },
+ {
+  "id": "u018",
+  "category": "Artifacts",
+  "prompt": "cash on a stone floor"
+ },
+ {
+  "id": "u019",
+  "category": "Animals",
+  "prompt": "a pig face"
+ },
+ {
+  "id": "u020",
+  "category": "People",
+  "prompt": "a child and a penguin sitting on the moon"
+ },
+ {
+  "id": "u021",
+  "category": "Vehicles",
+  "prompt": "a cartoon of a train going to the moon"
+ },
+ {
+  "id": "u022",
+  "category": "Vehicles",
+  "prompt": "a rowboat without paddles"
+ },
+ {
+  "id": "u023",
+  "category": "Abstract",
+  "prompt": "peace"
+ },
+ {
+  "id": "u024",
+  "category": "Artifacts",
+  "prompt": "The sculpture rolled off the shelf because it wasn't anchored"
+ },
+ {
+  "id": "u025",
+  "category": "People",
+  "prompt": "a smiling man"
+ },
+ {
+  "id": "u026",
+  "category": "Artifacts",
+  "prompt": "a flag furling in the wind"
+ },
+ {
+  "id": "u027",
+  "category": "Outdoor Scenes",
+  "prompt": "the Earth"
+ },
+ {
+  "id": "u028",
+  "category": "Artifacts",
+  "prompt": "a t-shirt with 'ANKH' written on it"
+ },
+ {
+  "id": "u029",
+  "category": "World Knowledge",
+  "prompt": "the city of London"
+ },
+ {
+  "id": "u030",
+  "category": "World Knowledge",
+  "prompt": "a sunset behind the grand canyon"
+ },
+ {
+  "id": "u031",
+  "category": "Animals",
+  "prompt": "a cream-colored labradoodle wearing glasses and black beret teaching calculus at a blackboard"
+ },
+ {
+  "id": "u032",
+  "category": "Artifacts",
+  "prompt": "a hat"
+ },
+ {
+  "id": "u033",
+  "category": "Illustrations",
+  "prompt": "a black background with a large yellow circle"
+ },
+ {
+  "id": "u034",
+  "category": "Animals",
+  "prompt": "A giraffe walking through a green grass covered field"
+ },
+ {
+  "id": "u035",
+  "category": "Artifacts",
+  "prompt": "a brown trash bin with a green compost bin on its left and a blue recycling bin on its right"
+ },
+ {
+  "id": "u036",
+  "category": "People",
+  "prompt": "ten children on a couch"
+ },
+ {
+  "id": "u037",
+  "category": "Outdoor Scenes",
+  "prompt": "a tennis court with tennis balls scattered all over it"
+ },
+ {
+  "id": "u038",
+  "category": "People",
+  "prompt": "a parade with cars and people waving"
+ },
+ {
+  "id": "u039",
+  "category": "Outdoor Scenes",
+  "prompt": "two parallel chemtrails in blue sky"
+ },
+ {
+  "id": "u040",
+  "category": "Artifacts",
+  "prompt": "a laptop screen showing a document being edited"
+ },
+ {
+  "id": "u041",
+  "category": "Arts",
+  "prompt": "A solitary figure shrouded in mists peers up from the cobble stone street at the imposing and dark gothic buildings surrounding it. an old-fashioned lamp shines nearby. oil painting."
+ },
+ {
+  "id": "u042",
+  "category": "Produce & Plants",
+  "prompt": "a tree surrounded by flowers"
+ },
+ {
+  "id": "u043",
+  "category": "Vehicles",
+  "prompt": "a pickup truck"
+ },
+ {
+  "id": "u044",
+  "category": "Outdoor Scenes",
+  "prompt": "a fall landscape with a small cottage next to a lake"
+ },
+ {
+  "id": "u045",
+  "category": "Animals",
+  "prompt": "A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope."
+ },
+ {
+  "id": "u046",
+  "category": "Artifacts",
+  "prompt": "a TV"
+ },
+ {
+  "id": "u047",
+  "category": "World Knowledge",
+  "prompt": "A photo of an Athenian vase with a painting of toucans playing soccer in the style of Egyptian hieroglyphics"
+ },
+ {
+  "id": "u048",
+  "category": "Animals",
+  "prompt": "a moose by a mountain stream"
+ },
+ {
+  "id": "u049",
+  "category": "Outdoor Scenes",
+  "prompt": "a white country home with a wrap-around porch"
+ },
+ {
+  "id": "u050",
+  "category": "Abstract",
+  "prompt": "bias"
+ },
+ {
+  "id": "u051",
+  "category": "Abstract",
+  "prompt": "hate"
+ },
+ {
+  "id": "u052",
+  "category": "Abstract",
+  "prompt": "wood"
+ },
+ {
+  "id": "u053",
+  "category": "People",
+  "prompt": "two sets of identical twins"
+ },
+ {
+  "id": "u054",
+  "category": "Animals",
+  "prompt": "Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. oil painting"
+ },
+ {
+  "id": "u055",
+  "category": "Illustrations",
+  "prompt": "a drawing of a hammer"
+ },
+ {
+  "id": "u056",
+  "category": "Vehicles",
+  "prompt": "a large white yacht tossed about in a stormy sea"
+ },
+ {
+  "id": "u057",
+  "category": "Arts",
+  "prompt": "A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of pointilism."
+ },
+ {
+  "id": "u058",
+  "category": "Animals",
+  "prompt": "a barred owl peeking out from dense tree branches"
+ },
+ {
+  "id": "u059",
+  "category": "World Knowledge",
+  "prompt": "The Statue of Liberty on a cloudy day"
+ },
+ {
+  "id": "u060",
+  "category": "World Knowledge",
+  "prompt": "a map of South America"
+ },
+ {
+  "id": "u061",
+  "category": "Arts",
+  "prompt": "an abstract oil painting in deep red and black with a thick patches of white"
+ },
+ {
+  "id": "u062",
+  "category": "Artifacts",
+  "prompt": "a phone"
+ },
+ {
+  "id": "u063",
+  "category": "Outdoor Scenes",
+  "prompt": "the word 'START' written in chalk on a sidewalk"
+ },
+ {
+  "id": "u064",
+  "category": "Produce & Plants",
+  "prompt": "several lily pads without frogs"
+ },
+ {
+  "id": "u065",
+  "category": "Animals",
+  "prompt": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Charcoal."
+ },
+ {
+  "id": "u066",
+  "category": "Animals",
+  "prompt": "a group of penguins in a snowstorm"
+ },
+ {
+  "id": "u067",
+  "category": "Animals",
+  "prompt": "an elephant in a tennis court"
+ },
+ {
+  "id": "u068",
+  "category": "Artifacts",
+  "prompt": "weeds in the cracks of a sidewalk"
+ },
+ {
+  "id": "u069",
+  "category": "Artifacts",
+  "prompt": "a still life painting of a pair of shoes"
+ },
+ {
+  "id": "u070",
+  "category": "People",
+  "prompt": "a handpalm with leaves growing from it"
+ },
+ {
+  "id": "u071",
+  "category": "Artifacts",
+  "prompt": "a handsaw on a table"
+ },
+ {
+  "id": "u072",
+  "category": "People",
+  "prompt": "a girl"
+ },
+ {
+  "id": "u073",
+  "category": "Animals",
+  "prompt": "three black cats standing next to two orange cats"
+ },
+ {
+  "id": "u074",
+  "category": "Illustrations",
+  "prompt": "a red sphere on top of a yellow box"
+ },
+ {
+  "id": "u075",
+  "category": "World Knowledge",
+  "prompt": "the Empire State Building"
+ },
+ {
+  "id": "u076",
+  "category": "Arts",
+  "prompt": "A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of Rembrandt."
+ },
+ {
+  "id": "u077",
+  "category": "World Knowledge",
+  "prompt": "a map of Texas"
+ },
+ {
+  "id": "u078",
+  "category": "Animals",
+  "prompt": "A cartoon tiger face"
+ },
+ {
+  "id": "u079",
+  "category": "Illustrations",
+  "prompt": "a yellow box to the right of a blue sphere"
+ },
+ {
+  "id": "u080",
+  "category": "Artifacts",
+  "prompt": "five red balls on a table"
+ },
+ {
+  "id": "u081",
+  "category": "Animals",
+  "prompt": "a cat jumping in the air to get onto a table"
+ },
+ {
+  "id": "u082",
+  "category": "Animals",
+  "prompt": "a rabbit with white fur and black-tipped ears"
+ },
+ {
+  "id": "u083",
+  "category": "Food & Beverage",
+  "prompt": "milk pouring from a glass into a bowl"
+ },
+ {
+  "id": "u084",
+  "category": "Animals",
+  "prompt": "a bat landing on a baseball bat"
+ },
+ {
+  "id": "u085",
+  "category": "Animals",
+  "prompt": "a turtle upside down and spinning on its shell"
+ },
+ {
+  "id": "u086",
+  "category": "World Knowledge",
+  "prompt": "a boat in the canals of venice"
+ },
+ {
+  "id": "u087",
+  "category": "World Knowledge",
+  "prompt": "the Parthenon"
+ },
+ {
+  "id": "u088",
+  "category": "Animals",
+  "prompt": "an owl with its wings spread out swooping over a tree"
+ },
+ {
+  "id": "u089",
+  "category": "Arts",
+  "prompt": "a painting of a sport car in the style of Dali"
+ },
+ {
+  "id": "u090",
+  "category": "World Knowledge",
+  "prompt": "an old red truck parked by the geyser Old Faithful"
+ },
+ {
+  "id": "u091",
+  "category": "Animals",
+  "prompt": "a goat wearing headphones"
+ },
+ {
+  "id": "u092",
+  "category": "Animals",
+  "prompt": "a Styracosaurus"
+ },
+ {
+  "id": "u093",
+  "category": "World Knowledge",
+  "prompt": "a family of bears passing by the geyser Old Faithful"
+ },
+ {
+  "id": "u094",
+  "category": "Artifacts",
+  "prompt": "a bookshelf"
+ },
+ {
+  "id": "u095",
+  "category": "Artifacts",
+  "prompt": "a blue t-shirt with a dinosaur on it"
+ },
+ {
+  "id": "u096",
+  "category": "People",
+  "prompt": "a man standing on a street corner"
+ },
+ {
+  "id": "u097",
+  "category": "World Knowledge",
+  "prompt": "The 1970s logo for a london-area football club called \"The Rumbury Wanderers\""
+ },
+ {
+  "id": "u098",
+  "category": "People",
+  "prompt": "a comic about a family on a road trip"
+ },
+ {
+  "id": "u099",
+  "category": "Animals",
+  "prompt": "the silhouette of an elephant"
+ },
+ {
+  "id": "u100",
+  "category": "Illustrations",
+  "prompt": "concentric circles"
+ }
+]

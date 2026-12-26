@@ -102,7 +102,7 @@ REMOTE_BENCH_DIR = "/root/bench"
 REMOTE_ALLOC_DIR = "/root/alloc"
 
 BENCH_FILES = ["bench_common.py", "shadow.py", "run_bench.py"]
-ALLOC_FILES = ["prompts.json", "analyze_alloc.py"]
+ALLOC_FILES = ["prompts.json", "prompts_parti.json", "analyze_alloc.py"]
 
 # analyze_alloc is stdlib-only, so it imports cleanly both locally (app
 # definition) and in the container (where the files live under /root/alloc).
@@ -150,6 +150,18 @@ MODELS = {
         "steps": 8,
         "step": 4,
         "blocks_attr": "layers",
+    },
+    # ../prompts100/PREREG.md: 100 public prompts, one seed, k = 50
+    "zimage-parti": {
+        "repo": "Tongyi-MAI/Z-Image-Turbo",
+        "pipeline_class": "ZImagePipeline",
+        "call_kwargs": {"guidance_scale": 0.0},
+        "steps": 8,
+        "step": 4,
+        "blocks_attr": "layers",
+        "prompts_file": "prompts_parti.json",
+        "seeds": [0],
+        "k": 50,
     },
     "ideogram": {
         "repo": "ideogram-ai/Ideogram-4.6-dev",
@@ -602,9 +614,10 @@ def run_models(model="krea2", smoke=False):
     EXPERIMENT = f"models-{model}"
     STEPS = spec["steps"]
     STEP = spec["step"]
-    SEEDS_USED = [0] if smoke else list(SEEDS)
+    SEEDS_USED = [0] if smoke else list(spec.get("seeds", SEEDS))
 
-    prompts_path = os.path.join(REMOTE_ALLOC_DIR, "prompts.json")
+    prompts_path = os.path.join(REMOTE_ALLOC_DIR,
+                                spec.get("prompts_file", "prompts.json"))
     prompts = common.load_prompts(prompts_path)
     if smoke:
         prompts = prompts[:2]
@@ -635,7 +648,7 @@ def run_models(model="krea2", smoke=False):
         "step": STEP,
         "warmup": WARMUP,
         "c_threshold": C_THRESHOLD,
-        "k": K_FIXED,
+        "k": spec.get("k", K_FIXED),
         "height": HEIGHT,
         "width": WIDTH,
         "batch_size": 1,
@@ -1021,7 +1034,7 @@ def run_models(model="krea2", smoke=False):
             "bootstrap_seed": BOOT_SEED,
         })
         report = build_report(model_rows, report_config, smoke=smoke,
-                             k=K_FIXED, n_boot=N_BOOT, seed=BOOT_SEED)
+                             k=config["k"], n_boot=N_BOOT, seed=BOOT_SEED)
         tmp_path = os.path.join(out_dir, "report.json.tmp")
         with open(tmp_path, "w", encoding="utf-8") as f:
             json.dump(report, f, indent=2, allow_nan=False)

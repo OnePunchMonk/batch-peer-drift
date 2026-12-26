@@ -58,6 +58,7 @@ RESULTS_DIR = f"{CACHE_DIR}/results"
 # --exp name -> (bench variant, prompts file). See ../cutoff/PREREG.md.
 EXPERIMENTS = {"alloc-turbo8": ("turbo8", "prompts.json"),
                "alloc-hyper8": ("hyper8", "prompts.json"),
+               "parti-turbo8": ("turbo8", "prompts_parti.json"),
                "cutoff-turbo8": ("turbo8", "prompts_r.json")}
 REMOTE_BENCH_DIR = "/root/bench"
 REMOTE_ALLOC_DIR = "/root/alloc"
@@ -66,7 +67,8 @@ ALLOC_DIR = os.path.dirname(os.path.abspath(__file__))
 BENCH_DIR = os.path.normpath(os.path.join(ALLOC_DIR, "..", "..", "bench"))
 
 BENCH_FILES = ["bench_common.py", "shadow.py", "run_bench.py"]
-ALLOC_FILES = ["prompts.json", "prompts_r.json", "analyze_alloc.py"]
+ALLOC_FILES = ["prompts.json", "prompts_r.json", "prompts_parti.json",
+               "analyze_alloc.py"]
 
 # Same pinned deps as bench/modal_app.py (cache-dit 1.5.1 needs
 # diffusers>=0.36.0 and transformers>=4.55.2; torch 2.7.1; peft for LoRA;
@@ -155,7 +157,8 @@ def run_alloc(smoke=False, exp="alloc-turbo8"):
     variant = common.VARIANTS[VARIANT]
     THRESHOLD = 0.12
     STEP = 4                        # 0-based step index (see module docstring)
-    SEEDS = [0] if smoke else [0, 1]
+    # parti: 100 prompts, one seed (../prompts100/PREREG.md)
+    SEEDS = [0] if smoke or exp.startswith("parti") else [0, 1]
     STEPS = variant["steps"]         # 8
     GUIDANCE = variant["guidance"]   # 3.5
     WARMUP = variant["warmup"]       # 2

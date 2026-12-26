@@ -56,6 +56,15 @@ All Ideogram scores were below 0.12 and all Z-Image scores were above it, so the
 
 **Prompt set caveat.** All five setups used the same 32 LLM-written English prompts with 2 seeds, so they are not independent evidence, and the effective sample is closer to 32 than 64 because the score depends mostly on the prompt. Only the Turbo result was repeated on new prompts.
 
+**Check on public prompts.** 100 prompts drawn at random from PartiPrompts, 1 seed, skipping 50 of 100, H100 ([pre-registration](experiments/prompts100/PREREG.md)):
+
+| Model | Lowest change | Random | Flipped | 95% CI of flipped minus lowest |
+|---|---|---|---|---|
+| FLUX.1-dev Turbo | 0.030 | 0.024 | 0.018 | -0.019 to -0.008 |
+| Z-Image Turbo | 0.021 | 0.016 | 0.012 | -0.012 to -0.005 |
+
+The ranking held on both. The fixed Turbo cut-off **failed** its test: flipped skipped 51 requests against 62 for the default rule, below the required 90% (total loss 0.018 against 0.036). Set the cut-off on your own traffic. Hyper, Ideogram and Krea were not rerun.
+
 Details: [alloc](experiments/alloc/PREREG.md), [replication and cut-off](experiments/cutoff/PREREG.md), [other models](experiments/models/PREREG.md).
 
 ## A fidelity bound for one setting
@@ -92,4 +101,4 @@ Set `BENCH_TIMEOUT` (seconds) to cap GPU spend. Harness details: [bench/SPEC.md]
 
 ## Credits
 
-Built on [cache-dit](https://github.com/vipshop/cache-dit) (Apache-2.0); `steps_mask_from_bins` in `bench/bench_common.py` mirrors its step-mask function for testing. Images are generated with [FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) under its non-commercial license. The 8-step LoRAs are [FLUX.1-Turbo-Alpha](https://huggingface.co/alimama-creative/FLUX.1-Turbo-Alpha) and [Hyper-SD](https://huggingface.co/ByteDance/Hyper-SD). [Ideogram 4.6](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) and [Krea 2 Turbo](https://huggingface.co/krea/Krea-2-Turbo) have their own restrictive licenses; only metrics from them are published here. [Z-Image Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) is Apache-2.0. Code is MIT licensed; see [LICENSE](LICENSE).
+Built on [cache-dit](https://github.com/vipshop/cache-dit) (Apache-2.0); `steps_mask_from_bins` in `bench/bench_common.py` mirrors its step-mask function for testing. Images are generated with [FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) under its non-commercial license. The 8-step LoRAs are [FLUX.1-Turbo-Alpha](https://huggingface.co/alimama-creative/FLUX.1-Turbo-Alpha) and [Hyper-SD](https://huggingface.co/ByteDance/Hyper-SD). [Ideogram 4.6](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) and [Krea 2 Turbo](https://huggingface.co/krea/Krea-2-Turbo) have their own restrictive licenses; only metrics from them are published here. [Z-Image Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) is Apache-2.0. PartiPrompts is Apache-2.0. Code is MIT licensed; see [LICENSE](LICENSE).
