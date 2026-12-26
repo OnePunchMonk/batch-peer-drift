@@ -43,7 +43,20 @@ Single skips at every step give the same picture ([rules](experiments/sweep/PRER
 
 Its wins are on separated skips. On 3 consecutive skips it is worse than drop everywhere except FLUX.1-dev at 28 steps, where there is no clear difference. In stock 1.5.11 the first derivative is only formed from step 3, so an 8-step run that skips step 3 gets plain reuse.
 
-Limits: TaylorSeer order 2 and other calibrators were not tested. All metrics measure closeness to the uncached image, not image quality, and a run with fewer steps changes the whole image. One seed. 150 DrawBench prompts are held out and unused.
+Limits: TaylorSeer order 2 and other calibrators were not tested. The LPIPS tables measure closeness to the uncached image, not image quality, and a run with fewer steps changes the whole image. One seed. A confirmation run on 150 held out DrawBench prompts was stopped early for cost and has not been analysed.
+
+**Quality scores on the same images** (ImageReward 1.0 and CLIP ViT-L/14, [numbers](experiments/sweep/results/scores_summary.txt)). Better or worse means the 95% interval of the gap to drop excludes zero.
+
+| Against drop, 25 patterns | Better | No clear difference | Worse |
+|---|---|---|---|
+| Cache, ImageReward | 2 | 19 | 4 |
+| TaylorSeer, ImageReward | 3 | 19 | 3 |
+| Cache, CLIP | 3 | 22 | 0 |
+| TaylorSeer, CLIP | 7 | 17 | 1 |
+
+So the result above is mostly about fidelity to the uncached image, not a visible loss of quality. Cache scores worse on ImageReward for 3 consecutive skips on FLUX.1-dev Turbo and Z-Image, and for both 3-step patterns on Qwen (0.70 to 0.73 against 0.86 to 0.88). CLIP does not register the grain on Qwen and on one of those patterns scores it higher.
+
+**Latency** (H100 80GB, 3 measured prompts per arm after one warmup): cache takes 1.3% longer than drop at the median and 4.8% at most, so the two are compared at close to equal cost.
 
 **This narrows the older follow-up sections below.** On the new prompts the inverted ranking held at every step only for FLUX.1-dev Turbo and Hyper; it did not replicate for Z-Image. On FLUX the cost of caching a step and of dropping it rank prompts almost identically, so the score there tracks how sensitive a prompt is to losing a step, not a cache-specific error.
 

@@ -78,8 +78,9 @@ image = (
 )
 for _f in ("bench_common.py", "shadow.py", "run_bench.py"):
     image = image.add_local_file(os.path.join(BENCH_DIR, _f), f"/root/bench/{_f}")
-image = image.add_local_file(os.path.join(HERE, "prompts_stage2.json"),
-                             "/root/sweep/prompts_stage2.json")
+for _stage in (2, 3):
+    image = image.add_local_file(os.path.join(HERE, f"prompts_stage{_stage}.json"),
+                                 f"/root/sweep/prompts_stage{_stage}.json")
 
 app = modal.App("sweep")
 volume = modal.Volume.from_name(VOLUME_NAME, create_if_missing=True)
@@ -200,7 +201,8 @@ def ssim(torch, a, b):
 @app.function(image=image, gpu="H100!", memory=98304, timeout=TIMEOUT,
               volumes={CACHE_DIR: volume},
               secrets=[modal.Secret.from_name("huggingface")])
-def run(setup: str, smoke: bool, multi: bool = False, taylor: bool = False):
+def run(setup: str, smoke: bool, multi: bool = False, taylor: bool = False,
+        heldout: bool = False, latency: bool = False):
     sys.path.insert(0, "/root/bench")
     import numpy as np
     import torch
@@ -211,16 +213,18 @@ def run(setup: str, smoke: bool, multi: bool = False, taylor: bool = False):
     import bench_common as common
     import run_bench as rb
 
-    multi = multi or taylor
+    multi = multi or taylor or heldout or latency
     spec = SETUPS[setup]
     steps = spec["steps"]
     positions = spec.get("positions", list(range(2, steps)))
-    with open("/root/sweep/prompts_stage2.json") as f:
-        prompts = json.load(f)[:spec.get("n_prompts", 40 if multi else 50)]
+    with open(f"/root/sweep/prompts_stage{3 if heldout else 2}.json") as f:
+        prompts = json.load(f)
+    if not heldout:
+        prompts = prompts[:spec.get("n_prompts", 40 if multi else 50)]
     sets = MULTI.get(setup, MULTI["default"]) if multi else {}
     if smoke:
         prompts, positions = prompts[:2], [positions[0], positions[-1]]
-    out = (f"{CACHE_DIR}/results/sweep-{'taylor-' if taylor else 'multi-' if multi else ''}{setup}"
+    out = (f"{CACHE_DIR}/results/sweep-{'latency-' if latency else 'heldout-' if heldout else 'taylor-' if taylor else 'multi-' if multi else ''}{setup}"
            + ("-smoke" if smoke else ""))
     os.makedirs(f"{out}/png", exist_ok=True)
     path = f"{out}/samples.jsonl"
@@ -341,6 +345,41 @@ def run(setup: str, smoke: bool, multi: bool = False, taylor: bool = False):
         return {"lpips": d, "psnr": 10 * math.log10(1 / max(mse, 1e-10)),
                 "ssim": ssim(torch, a, b)}
 
+    if latency:
+        import random
+        import time
+        arms = [("full", None, None)] + [(m, n, sk) for n, sk in sets.items()
+                                        for m in ("cache", "taylor", "drop")]
+        times = {f"{m}/{n}": [] for m, n, _ in arms}
+        rng = random.Random(0)
+        for i, p_ in enumerate(prompts[:2 if smoke else 4]):  # first is warmup
+            order = list(arms)
+            rng.shuffle(order)
+            for method, name, skip in order:
+                rb.disable_cache(cache_dit, pipe)
+                if method in ("cache", "taylor"):
+                    enable(mask=common.mask_from_skipped(steps, skip),
+                           order=1 if method == "taylor" else None)
+                torch.cuda.synchronize()
+                start = time.perf_counter()
+                if method == "drop":
+                    dropped(skip, p_["prompt"], 0)
+                else:
+                    generate(p_["prompt"], 0, steps)
+                torch.cuda.synchronize()
+                seconds = time.perf_counter() - start
+                if method in ("cache", "taylor"):
+                    got = rb.read_skipped_steps(pipe, steps)
+                    assert got == skip, (got, skip)
+                if i:
+                    times[f"{method}/{name}"].append(seconds)
+            with open(f"{out}/latency.json", "w") as f:
+                json.dump({"setup": setup, "steps": steps, "revision": revision,
+                           "gpu": torch.cuda.get_device_name(), "seconds": times}, f)
+            volume.commit()
+            print(f"[latency] prompt {i} done", flush=True)
+        print(f"[sweep] {setup} finished, latency", flush=True)
+        return
     for p_ in prompts:
         if p_["id"] in done:
             continue
@@ -387,6 +426,31 @@ def run(setup: str, smoke: bool, multi: bool = False, taylor: bool = False):
             print(f"[sweep] {p_['id']} ref={row['ref_check']['lpips']:.4f} " + " ".join(
                 f"{k}={v['lpips']:.3f}(d{v['vs_plain']:.3f})"
                 for k, v in row["reuse"].items()), flush=True)
+            continue
+        if heldout:
+            row["taylor"] = {}
+            for name, skip in sets.items():
+                imgs = {}
+                for method, order in (("reuse", None), ("taylor", 1)):
+                    rb.disable_cache(cache_dit, pipe)
+                    enable(mask=common.mask_from_skipped(steps, skip), order=order)
+                    imgs[method] = generate(prompt, seed, steps)
+                    got = rb.read_skipped_steps(pipe, steps)
+                    assert got == skip, (got, skip)
+                    row[method][name] = metrics(imgs[method], ref)
+                row["taylor"][name]["vs_plain"] = metrics(imgs["taylor"], imgs["reuse"])["lpips"]
+                assert row["taylor"][name]["vs_plain"] > 0, ("calibrator inactive", name)
+                rb.disable_cache(cache_dit, pipe)
+                imgs["drop"] = dropped(skip, prompt, seed)
+                row["drop"][name] = metrics(imgs["drop"], ref)
+                for method, tag in (("reuse", "S"), ("taylor", "T"), ("drop", "D")):
+                    imgs[method].save(f"{out}/png/{p_['id']}_{tag}{name}.png")
+            with open(path, "a") as f:
+                f.write(json.dumps(row) + "\n")
+            volume.commit()
+            print(f"[sweep] {p_['id']} C={row['check_C']['lpips']:.4f} " + " ".join(
+                f"{n}={row['reuse'][n]['lpips']:.3f}/{row['taylor'][n]['lpips']:.3f}/"
+                f"{row['drop'][n]['lpips']:.3f}" for n in sets), flush=True)
             continue
         if multi:
             fewer = {}
@@ -443,7 +507,7 @@ def run(setup: str, smoke: bool, multi: bool = False, taylor: bool = False):
 
 @app.local_entrypoint()
 def main(setup: str, smoke: bool = False, multi: bool = False,
-         taylor: bool = False):
+         taylor: bool = False, heldout: bool = False, latency: bool = False):
     if setup not in SETUPS:
         raise SystemExit(f"choose from {sorted(SETUPS)}")
-    run.remote(setup, smoke, multi, taylor)
+    run.remote(setup, smoke, multi, taylor, heldout, latency)

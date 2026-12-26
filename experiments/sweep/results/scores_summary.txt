@@ -1,0 +1,132 @@
+reward: cache against drop (higher is better) {'better': 2, 'worse': 4, 'unclear': 19}
+  turbo8    two      n=40 cache=0.965 drop=0.966 gap=-0.001 [-0.008, +0.006] unclear
+  turbo8    spread3  n=40 cache=0.959 drop=0.953 gap=+0.005 [-0.004, +0.015] unclear
+  turbo8    run3     n=40 cache=0.934 drop=0.952 gap=-0.018 [-0.033, -0.006] worse
+  hyper8    two      n=40 cache=1.015 drop=1.013 gap=+0.001 [-0.006, +0.008] unclear
+  hyper8    spread3  n=40 cache=1.032 drop=1.019 gap=+0.013 [+0.003, +0.023] better
+  hyper8    run3     n=40 cache=0.970 drop=0.974 gap=-0.005 [-0.020, +0.011] unclear
+  flux28    two      n=20 cache=1.202 drop=1.203 gap=-0.001 [-0.005, +0.004] unclear
+  flux28    spread3  n=20 cache=1.205 drop=1.210 gap=-0.004 [-0.011, +0.002] unclear
+  flux28    run3     n=20 cache=1.195 drop=1.198 gap=-0.004 [-0.015, +0.005] unclear
+  flux28    half     n=20 cache=1.163 drop=1.158 gap=+0.005 [-0.015, +0.026] unclear
+  zimage    two      n=40 cache=0.968 drop=0.980 gap=-0.012 [-0.029, +0.008] unclear
+  zimage    spread3  n=40 cache=0.955 drop=0.971 gap=-0.016 [-0.042, +0.010] unclear
+  zimage    run3     n=40 cache=0.911 drop=0.955 gap=-0.044 [-0.074, -0.015] worse
+  krea2     two      n=40 cache=1.166 drop=1.172 gap=-0.005 [-0.018, +0.009] unclear
+  krea2     spread3  n=40 cache=1.116 drop=1.156 gap=-0.040 [-0.124, +0.019] unclear
+  krea2     run3     n=40 cache=1.115 drop=1.142 gap=-0.027 [-0.144, +0.052] unclear
+  ideogram  two      n=40 cache=0.950 drop=0.951 gap=-0.001 [-0.008, +0.005] unclear
+  ideogram  spread3  n=40 cache=0.947 drop=0.948 gap=-0.001 [-0.011, +0.009] unclear
+  ideogram  run3     n=40 cache=0.940 drop=0.947 gap=-0.007 [-0.015, +0.001] unclear
+  ernie     two      n=40 cache=1.151 drop=1.149 gap=+0.001 [-0.005, +0.009] unclear
+  ernie     spread3  n=40 cache=1.158 drop=1.149 gap=+0.009 [-0.001, +0.018] unclear
+  ernie     run3     n=40 cache=1.168 drop=1.155 gap=+0.013 [+0.006, +0.021] better
+  qwen      two      n=40 cache=0.883 drop=0.886 gap=-0.003 [-0.024, +0.026] unclear
+  qwen      spread3  n=40 cache=0.728 drop=0.882 gap=-0.153 [-0.275, -0.056] worse
+  qwen      run3     n=40 cache=0.698 drop=0.864 gap=-0.167 [-0.290, -0.075] worse
+reward: taylor against drop (higher is better) {'better': 3, 'worse': 3, 'unclear': 19}
+  turbo8    two      n=40 taylor=0.979 drop=0.966 gap=+0.013 [+0.002, +0.024] better
+  turbo8    spread3  n=40 taylor=0.978 drop=0.953 gap=+0.025 [+0.004, +0.046] better
+  turbo8    run3     n=40 taylor=0.943 drop=0.952 gap=-0.009 [-0.059, +0.040] unclear
+  hyper8    two      n=40 taylor=1.021 drop=1.013 gap=+0.008 [-0.006, +0.023] unclear
+  hyper8    spread3  n=40 taylor=1.049 drop=1.019 gap=+0.031 [+0.014, +0.049] better
+  hyper8    run3     n=40 taylor=0.905 drop=0.974 gap=-0.070 [-0.171, +0.018] unclear
+  flux28    two      n=20 taylor=1.193 drop=1.203 gap=-0.010 [-0.022, +0.000] unclear
+  flux28    spread3  n=20 taylor=1.194 drop=1.210 gap=-0.016 [-0.050, +0.009] unclear
+  flux28    run3     n=20 taylor=1.203 drop=1.198 gap=+0.004 [-0.012, +0.023] unclear
+  flux28    half     n=20 taylor=1.206 drop=1.158 gap=+0.049 [-0.001, +0.115] unclear
+  zimage    two      n=40 taylor=0.977 drop=0.980 gap=-0.003 [-0.014, +0.007] unclear
+  zimage    spread3  n=40 taylor=0.983 drop=0.971 gap=+0.012 [-0.014, +0.048] unclear
+  zimage    run3     n=40 taylor=0.944 drop=0.955 gap=-0.011 [-0.076, +0.051] unclear
+  krea2     two      n=40 taylor=1.174 drop=1.172 gap=+0.002 [-0.014, +0.021] unclear
+  krea2     spread3  n=40 taylor=1.141 drop=1.156 gap=-0.015 [-0.074, +0.030] unclear
+  krea2     run3     n=40 taylor=0.880 drop=1.142 gap=-0.262 [-0.481, -0.095] worse
+  ideogram  two      n=40 taylor=0.951 drop=0.951 gap=-0.001 [-0.017, +0.016] unclear
+  ideogram  spread3  n=40 taylor=0.922 drop=0.948 gap=-0.026 [-0.057, +0.003] unclear
+  ideogram  run3     n=40 taylor=0.920 drop=0.947 gap=-0.027 [-0.084, +0.020] unclear
+  ernie     two      n=40 taylor=1.148 drop=1.149 gap=-0.002 [-0.011, +0.008] unclear
+  ernie     spread3  n=40 taylor=1.143 drop=1.149 gap=-0.006 [-0.024, +0.012] unclear
+  ernie     run3     n=40 taylor=1.060 drop=1.155 gap=-0.095 [-0.228, -0.006] worse
+  qwen      two      n=40 taylor=0.883 drop=0.886 gap=-0.003 [-0.024, +0.021] unclear
+  qwen      spread3  n=40 taylor=0.841 drop=0.882 gap=-0.041 [-0.065, -0.018] worse
+  qwen      run3     n=40 taylor=0.803 drop=0.864 gap=-0.061 [-0.158, +0.009] unclear
+clip: cache against drop (higher is better) {'better': 3, 'worse': 0, 'unclear': 22}
+  turbo8    two      n=40 cache=27.968 drop=27.937 gap=+0.031 [-0.089, +0.128] unclear
+  turbo8    spread3  n=40 cache=27.972 drop=27.939 gap=+0.033 [-0.129, +0.178] unclear
+  turbo8    run3     n=40 cache=27.942 drop=27.978 gap=-0.036 [-0.216, +0.118] unclear
+  hyper8    two      n=40 cache=27.557 drop=27.544 gap=+0.013 [-0.044, +0.073] unclear
+  hyper8    spread3  n=40 cache=27.802 drop=27.737 gap=+0.065 [-0.024, +0.160] unclear
+  hyper8    run3     n=40 cache=27.798 drop=27.731 gap=+0.067 [-0.081, +0.213] unclear
+  flux28    two      n=20 cache=27.249 drop=27.280 gap=-0.030 [-0.116, +0.050] unclear
+  flux28    spread3  n=20 cache=27.284 drop=27.327 gap=-0.043 [-0.110, +0.020] unclear
+  flux28    run3     n=20 cache=27.449 drop=27.471 gap=-0.022 [-0.064, +0.021] unclear
+  flux28    half     n=20 cache=27.336 drop=27.331 gap=+0.005 [-0.088, +0.101] unclear
+  zimage    two      n=40 cache=28.158 drop=28.200 gap=-0.043 [-0.377, +0.384] unclear
+  zimage    spread3  n=40 cache=28.475 drop=28.273 gap=+0.202 [-0.105, +0.636] unclear
+  zimage    run3     n=40 cache=28.090 drop=28.112 gap=-0.022 [-0.296, +0.246] unclear
+  krea2     two      n=40 cache=28.688 drop=28.653 gap=+0.034 [-0.089, +0.165] unclear
+  krea2     spread3  n=40 cache=29.346 drop=28.710 gap=+0.636 [+0.240, +1.010] better
+  krea2     run3     n=40 cache=28.693 drop=28.698 gap=-0.005 [-0.398, +0.372] unclear
+  ideogram  two      n=40 cache=28.181 drop=28.250 gap=-0.069 [-0.173, +0.011] unclear
+  ideogram  spread3  n=40 cache=28.312 drop=28.276 gap=+0.036 [-0.041, +0.122] unclear
+  ideogram  run3     n=40 cache=28.311 drop=28.338 gap=-0.027 [-0.108, +0.045] unclear
+  ernie     two      n=40 cache=27.311 drop=27.301 gap=+0.010 [-0.035, +0.062] unclear
+  ernie     spread3  n=40 cache=27.369 drop=27.237 gap=+0.133 [+0.029, +0.245] better
+  ernie     run3     n=40 cache=27.265 drop=27.250 gap=+0.015 [-0.047, +0.076] unclear
+  qwen      two      n=40 cache=27.513 drop=27.502 gap=+0.011 [-0.172, +0.188] unclear
+  qwen      spread3  n=40 cache=29.542 drop=27.490 gap=+2.052 [+1.310, +2.828] better
+  qwen      run3     n=40 cache=27.580 drop=27.641 gap=-0.061 [-0.436, +0.328] unclear
+clip: taylor against drop (higher is better) {'better': 7, 'worse': 1, 'unclear': 17}
+  turbo8    two      n=40 taylor=28.047 drop=27.937 gap=+0.110 [+0.013, +0.218] better
+  turbo8    spread3  n=40 taylor=28.166 drop=27.939 gap=+0.227 [+0.034, +0.437] better
+  turbo8    run3     n=40 taylor=29.006 drop=27.978 gap=+1.028 [+0.527, +1.602] better
+  hyper8    two      n=40 taylor=27.559 drop=27.544 gap=+0.015 [-0.064, +0.095] unclear
+  hyper8    spread3  n=40 taylor=27.833 drop=27.737 gap=+0.096 [-0.048, +0.264] unclear
+  hyper8    run3     n=40 taylor=28.708 drop=27.731 gap=+0.977 [+0.489, +1.495] better
+  flux28    two      n=20 taylor=27.264 drop=27.280 gap=-0.016 [-0.166, +0.118] unclear
+  flux28    spread3  n=20 taylor=27.216 drop=27.327 gap=-0.111 [-0.276, +0.033] unclear
+  flux28    run3     n=20 taylor=27.431 drop=27.471 gap=-0.041 [-0.200, +0.119] unclear
+  flux28    half     n=20 taylor=27.285 drop=27.331 gap=-0.046 [-0.407, +0.303] unclear
+  zimage    two      n=40 taylor=28.262 drop=28.200 gap=+0.062 [-0.235, +0.491] unclear
+  zimage    spread3  n=40 taylor=28.638 drop=28.273 gap=+0.364 [+0.066, +0.829] better
+  zimage    run3     n=40 taylor=29.007 drop=28.112 gap=+0.895 [+0.367, +1.444] better
+  krea2     two      n=40 taylor=28.659 drop=28.653 gap=+0.006 [-0.155, +0.179] unclear
+  krea2     spread3  n=40 taylor=29.299 drop=28.710 gap=+0.589 [+0.238, +0.949] better
+  krea2     run3     n=40 taylor=28.535 drop=28.698 gap=-0.163 [-1.114, +0.731] unclear
+  ideogram  two      n=40 taylor=28.142 drop=28.250 gap=-0.108 [-0.244, +0.012] unclear
+  ideogram  spread3  n=40 taylor=28.288 drop=28.276 gap=+0.012 [-0.134, +0.158] unclear
+  ideogram  run3     n=40 taylor=28.376 drop=28.338 gap=+0.039 [-0.259, +0.319] unclear
+  ernie     two      n=40 taylor=27.249 drop=27.301 gap=-0.052 [-0.105, -0.000] worse
+  ernie     spread3  n=40 taylor=27.262 drop=27.237 gap=+0.026 [-0.105, +0.151] unclear
+  ernie     run3     n=40 taylor=27.123 drop=27.250 gap=-0.127 [-0.394, +0.141] unclear
+  qwen      two      n=40 taylor=27.548 drop=27.502 gap=+0.046 [-0.104, +0.205] unclear
+  qwen      spread3  n=40 taylor=27.427 drop=27.490 gap=-0.063 [-0.352, +0.201] unclear
+  qwen      run3     n=40 taylor=27.610 drop=27.641 gap=-0.031 [-0.310, +0.244] unclear
+latency, median seconds per image (3 measured prompts per arm)
+  turbo8    two      NVIDIA H100 80GB HBM3 full=2.20 cache=1.70 taylor=1.70 drop=1.69
+  turbo8    spread3  NVIDIA H100 80GB HBM3 full=2.20 cache=1.45 taylor=1.46 drop=1.44
+  turbo8    run3     NVIDIA H100 80GB HBM3 full=2.20 cache=1.45 taylor=1.45 drop=1.44
+  hyper8    two      NVIDIA H100 80GB HBM3 full=2.19 cache=1.69 taylor=1.69 drop=1.68
+  hyper8    spread3  NVIDIA H100 80GB HBM3 full=2.19 cache=1.44 taylor=1.44 drop=1.42
+  hyper8    run3     NVIDIA H100 80GB HBM3 full=2.19 cache=1.44 taylor=1.44 drop=1.42
+  flux28    two      NVIDIA H100 80GB HBM3 full=6.27 cache=5.84 taylor=5.85 drop=5.83
+  flux28    spread3  NVIDIA H100 80GB HBM3 full=6.27 cache=5.63 taylor=5.63 drop=5.61
+  flux28    run3     NVIDIA H100 80GB HBM3 full=6.27 cache=5.62 taylor=5.62 drop=5.61
+  flux28    half     NVIDIA H100 80GB HBM3 full=6.27 cache=3.69 taylor=3.70 drop=3.64
+  zimage    two      NVIDIA H100 80GB HBM3 full=1.41 cache=1.13 taylor=1.13 drop=1.10
+  zimage    spread3  NVIDIA H100 80GB HBM3 full=1.41 cache=0.98 taylor=0.98 drop=0.94
+  zimage    run3     NVIDIA H100 80GB HBM3 full=1.41 cache=0.99 taylor=0.98 drop=0.94
+  krea2     two      NVIDIA H100 80GB HBM3 full=3.07 cache=2.39 taylor=2.39 drop=2.34
+  krea2     spread3  NVIDIA H100 80GB HBM3 full=3.07 cache=2.04 taylor=2.04 drop=1.98
+  krea2     run3     NVIDIA H100 80GB HBM3 full=3.07 cache=2.04 taylor=2.05 drop=1.98
+  ideogram  two      NVIDIA H100 80GB HBM3 full=2.96 cache=2.51 taylor=2.51 drop=2.49
+  ideogram  spread3  NVIDIA H100 80GB HBM3 full=2.96 cache=2.28 taylor=2.28 drop=2.25
+  ideogram  run3     NVIDIA H100 80GB HBM3 full=2.96 cache=2.29 taylor=2.29 drop=2.26
+  ernie     two      NVIDIA H100 80GB HBM3 full=2.37 cache=1.83 taylor=1.83 drop=1.81
+  ernie     spread3  NVIDIA H100 80GB HBM3 full=2.37 cache=1.56 taylor=1.56 drop=1.53
+  ernie     run3     NVIDIA H100 80GB HBM3 full=2.37 cache=1.56 taylor=1.56 drop=1.53
+  qwen      two      NVIDIA H100 80GB HBM3 full=2.06 cache=1.59 taylor=1.59 drop=1.58
+  qwen      spread3  NVIDIA H100 80GB HBM3 full=2.06 cache=1.36 taylor=1.36 drop=1.34
+  qwen      run3     NVIDIA H100 80GB HBM3 full=2.06 cache=1.36 taylor=1.36 drop=1.34
+cache time / drop time: min 1.002 median 1.013 max 1.048
+taylor time / drop time: min 1.002 median 1.012 max 1.049
