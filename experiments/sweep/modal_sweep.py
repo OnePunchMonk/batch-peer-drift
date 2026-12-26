@@ -162,6 +162,23 @@ class Probe:
             h.remove()
 
 
+def fixed_derivative(self, Y):
+    """TaylorSeerState.derivative of cache-dit 1.5.11 with `current_step > 1`
+    replaced by `window > 0` (TAYLOR.md, arm o1fix)."""
+    dY = [None] * self.order
+    dY[0] = Y
+    window = self.current_step - self.last_non_approximated_step
+    if self.state["dY_prev"][0] is not None:
+        if dY[0].shape != self.state["dY_prev"][0].shape:
+            self.reset()
+    for i in range(self.n_derivatives):
+        if self.state["dY_prev"][i] is not None and window > 0:
+            dY[i + 1] = (dY[i] - self.state["dY_prev"][i]) / window
+        else:
+            break
+    return dY
+
+
 def ssim(torch, a, b):
     """Mean SSIM, 11px gaussian window, inputs [1,3,H,W] in [0,1]."""
     F = torch.nn.functional
@@ -183,7 +200,7 @@ def ssim(torch, a, b):
 @app.function(image=image, gpu="H100!", memory=98304, timeout=TIMEOUT,
               volumes={CACHE_DIR: volume},
               secrets=[modal.Secret.from_name("huggingface")])
-def run(setup: str, smoke: bool, multi: bool = False):
+def run(setup: str, smoke: bool, multi: bool = False, taylor: bool = False):
     sys.path.insert(0, "/root/bench")
     import numpy as np
     import torch
@@ -194,6 +211,7 @@ def run(setup: str, smoke: bool, multi: bool = False):
     import bench_common as common
     import run_bench as rb
 
+    multi = multi or taylor
     spec = SETUPS[setup]
     steps = spec["steps"]
     positions = spec.get("positions", list(range(2, steps)))
@@ -202,7 +220,7 @@ def run(setup: str, smoke: bool, multi: bool = False):
     sets = MULTI.get(setup, MULTI["default"]) if multi else {}
     if smoke:
         prompts, positions = prompts[:2], [positions[0], positions[-1]]
-    out = (f"{CACHE_DIR}/results/sweep-{'multi-' if multi else ''}{setup}"
+    out = (f"{CACHE_DIR}/results/sweep-{'taylor-' if taylor else 'multi-' if multi else ''}{setup}"
            + ("-smoke" if smoke else ""))
     os.makedirs(f"{out}/png", exist_ok=True)
     path = f"{out}/samples.jsonl"
@@ -215,6 +233,7 @@ def run(setup: str, smoke: bool, multi: bool = False):
         with open(path, "w") as f:
             f.writelines(rows)
     single = f"{CACHE_DIR}/results/sweep-{setup}/samples.jsonl"
+    multi_dir = f"{CACHE_DIR}/results/sweep-multi-{setup}"
     if multi and first is None and os.path.exists(single):
         with open(single) as f:  # same weights as the single-step sweep
             first = json.loads(f.readline())
@@ -252,7 +271,7 @@ def run(setup: str, smoke: bool, multi: bool = False):
     n_blocks = len(getattr(pipe.transformer, spec["blocks"]))
     print(f"[sweep] {setup} loaded, {n_blocks} blocks, positions {positions}")
 
-    def enable(mask=None):
+    def enable(mask=None, order=None):
         blocks = getattr(pipe.transformer, spec["blocks"])
         if spec.get("adapter"):
             module, name = spec["adapter"]
@@ -267,7 +286,11 @@ def run(setup: str, smoke: bool, multi: bool = False):
         cfg = rb.make_cache_config(cache_dit, threshold=1e-12, warmup=2,
                                    steps=steps, mask=mask)
         cfg.enable_separate_cfg = False
-        cache_dit.enable_cache(adapter, cache_config=cfg)
+        extra = {}
+        if order:
+            extra["calibrator_config"] = cache_dit.TaylorSeerCalibratorConfig(
+                taylorseer_order=order)
+        cache_dit.enable_cache(adapter, cache_config=cfg, **extra)
 
     def generate(prompt, seed, expected_calls, n_steps=steps):
         calls = {"n": 0}
@@ -337,6 +360,34 @@ def run(setup: str, smoke: bool, multi: bool = False):
         enable()
         row["check_C"] = metrics(generate(prompt, seed, steps), ref)
         assert row["check_C"]["lpips"] <= 0.001, ("cache changes output", row["check_C"])
+        if taylor:
+            from PIL import Image
+            row["ref_check"] = metrics(Image.open(f"{multi_dir}/png/{p_['id']}_A.png"), ref)
+            assert row["ref_check"]["lpips"] <= 0.001, row["ref_check"]
+            from cache_dit.caching.cache_contexts.calibrators import taylorseer as ts
+            stock = ts.TaylorSeerState.derivative
+            for name, skip in sets.items():
+                for arm in ("o1", "o1fix"):
+                    ts.TaylorSeerState.derivative = stock if arm == "o1" else fixed_derivative
+                    rb.disable_cache(cache_dit, pipe)
+                    enable(mask=common.mask_from_skipped(steps, skip), order=1)
+                    img = generate(prompt, seed, steps)
+                    got = rb.read_skipped_steps(pipe, steps)
+                    assert got == skip, (got, skip)
+                    img.save(f"{out}/png/{p_['id']}_T{arm}{name}.png")
+                    key = f"{name}/{arm}"
+                    row["reuse"][key] = metrics(img, ref)
+                    plain = Image.open(f"{multi_dir}/png/{p_['id']}_S{name}.png")
+                    row["reuse"][key]["vs_plain"] = metrics(img, plain)["lpips"]
+                    assert row["reuse"][key]["vs_plain"] > 0, ("calibrator inactive", key)
+            ts.TaylorSeerState.derivative = stock
+            with open(path, "a") as f:
+                f.write(json.dumps(row) + "\n")
+            volume.commit()
+            print(f"[sweep] {p_['id']} ref={row['ref_check']['lpips']:.4f} " + " ".join(
+                f"{k}={v['lpips']:.3f}(d{v['vs_plain']:.3f})"
+                for k, v in row["reuse"].items()), flush=True)
+            continue
         if multi:
             fewer = {}
             row["fewer"] = {}
@@ -391,7 +442,8 @@ def run(setup: str, smoke: bool, multi: bool = False):
 
 
 @app.local_entrypoint()
-def main(setup: str, smoke: bool = False, multi: bool = False):
+def main(setup: str, smoke: bool = False, multi: bool = False,
+         taylor: bool = False):
     if setup not in SETUPS:
         raise SystemExit(f"choose from {sorted(SETUPS)}")
-    run.remote(setup, smoke, multi)
+    run.remote(setup, smoke, multi, taylor)

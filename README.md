@@ -27,7 +27,23 @@ Eight setups, DrawBench prompts, 1024px, H100, cache-dit 1.5.11 with plain first
 
 Single skips at every step give the same picture ([rules](experiments/sweep/PREREG.md), [numbers](experiments/sweep/results/single_summary.txt)).
 
-Limits: only plain residual reuse was tested, not TaylorSeer or other calibrators. All metrics measure closeness to the uncached image, not image quality, and a run with fewer steps changes the whole image. One seed. 150 DrawBench prompts are held out and unused.
+**TaylorSeer calibrator** (order 1, same skipped steps, [rules written first](experiments/sweep/TAYLOR.md), [numbers](experiments/sweep/results/taylor_summary.txt)) helps on some skips and hurts on more:
+
+| TaylorSeer against drop, 25 patterns | Better | No clear difference | Worse |
+|---|---|---|---|
+| Stock 1.5.11 | 6 (3 with a gap of 0.01 or more) | 4 | 15 (13) |
+| Derivative starting one step earlier (modified library) | 3 (2) | 4 | 18 (15) |
+
+| Example | TaylorSeer (stock) | Drop | Plain cache |
+|---|---|---|---|
+| ERNIE, 3 separated of 8 | 0.032 | 0.057 | 0.046 |
+| FLUX.1-dev Turbo, 3 separated of 8 | 0.107 | 0.127 | 0.126 |
+| FLUX.1-dev, 12 separated of 28 (20 prompts) | 0.110 | 0.129 | 0.130 |
+| Krea 2 Turbo, 3 consecutive of 8 | 0.413 | 0.133 | 0.207 |
+
+Its wins are on separated skips. On 3 consecutive skips it is worse than drop everywhere except FLUX.1-dev at 28 steps, where there is no clear difference. In stock 1.5.11 the first derivative is only formed from step 3, so an 8-step run that skips step 3 gets plain reuse.
+
+Limits: TaylorSeer order 2 and other calibrators were not tested. All metrics measure closeness to the uncached image, not image quality, and a run with fewer steps changes the whole image. One seed. 150 DrawBench prompts are held out and unused.
 
 **This narrows the older follow-up sections below.** On the new prompts the inverted ranking held at every step only for FLUX.1-dev Turbo and Hyper; it did not replicate for Z-Image. On FLUX the cost of caching a step and of dropping it rank prompts almost identically, so the score there tracks how sensitive a prompt is to losing a step, not a cache-specific error.
 
