@@ -79,6 +79,7 @@ Download results with:
   modal volume get diffusion-cache-bench /results/models-krea2 ./results/models-krea2
 """
 
+import importlib
 import json
 import math
 import os
@@ -159,6 +160,39 @@ MODELS = {
         "steps": 8,
         "step": 4,
         "blocks_attr": "layers",
+        "prompts_file": "prompts_parti.json",
+        "seeds": [0],
+        "k": 50,
+    },
+    # ../prompts100/PREREG.md, second round: same 100 prompts, one seed, k = 50.
+    # "adapter": use cache-dit's own adapter for the model (module, function).
+    "ernie-parti": {
+        "repo": "baidu/ERNIE-Image-Turbo",
+        "pipeline_class": "ErnieImagePipeline",
+        # use_pe rewrites the prompt with a sampled LLM: off, so arms match
+        "call_kwargs": {"guidance_scale": 1.0, "use_pe": False},
+        "load_kwargs": {"pe": None, "pe_tokenizer": None},
+        "adapter": ("ernie_image", "ernie_image_adapter"),
+        "steps": 8,
+        "step": 4,
+        "blocks_attr": "layers",
+        "prompts_file": "prompts_parti.json",
+        "seeds": [0],
+        "k": 50,
+    },
+    "qwen-parti": {
+        "repo": "Qwen/Qwen-Image-2512",
+        "pipeline_class": "QwenImagePipeline",
+        "call_kwargs": {"true_cfg_scale": 1.0},
+        "lora": ("lightx2v/Qwen-Image-2512-Lightning",
+                 "Qwen-Image-2512-Lightning-8steps-V1.0-bf16.safetensors",
+                 "4609161e308ce82018a42c2a0c9b107e865bb751"),
+        "forward_pattern": "Pattern_1",
+        "lightning_scheduler": True,
+        "adapter": ("qwen_image", "qwenimage_adapter"),
+        "steps": 8,
+        "step": 4,
+        "blocks_attr": "transformer_blocks",
         "prompts_file": "prompts_parti.json",
         "seeds": [0],
         "k": 50,
@@ -654,7 +688,10 @@ def run_models(model="krea2", smoke=False):
         "batch_size": 1,
         "seeds": list(SEEDS_USED),
         "blocks_attr": spec["blocks_attr"],
-        "forward_pattern": "Pattern_3",
+        "forward_pattern": spec.get("forward_pattern", "Pattern_3"),
+        **{k: list(spec[k]) if isinstance(spec[k], tuple) else spec[k]
+           for k in ("adapter", "lora", "lightning_scheduler", "load_kwargs")
+           if k in spec},
         "call_kwargs": spec.get("call_kwargs", {}),
         "prompts_sha256": common.prompts_hash(prompts_path),
         "versions": versions,
@@ -742,7 +779,27 @@ def run_models(model="krea2", smoke=False):
                   f"{spec['pipeline_class']}")
             pipe = pipe_cls.from_pretrained(
                 spec["repo"], revision=revisions["model"]["revision"],
-                torch_dtype=torch.bfloat16, token=hf_token)
+                torch_dtype=torch.bfloat16, token=hf_token,
+                **spec.get("load_kwargs", {}))
+            if spec.get("lightning_scheduler"):
+                # values from ModelTC/Qwen-Image-Lightning generate_with_diffusers.py
+                pipe.scheduler = diffusers.FlowMatchEulerDiscreteScheduler.from_config({
+                    "base_image_seq_len": 256, "base_shift": math.log(3),
+                    "invert_sigmas": False, "max_image_seq_len": 8192,
+                    "max_shift": math.log(3), "num_train_timesteps": 1000,
+                    "shift": 1.0, "shift_terminal": None,
+                    "stochastic_sampling": False,
+                    "time_shift_type": "exponential", "use_beta_sigmas": False,
+                    "use_dynamic_shifting": True,
+                    "use_exponential_sigmas": False, "use_karras_sigmas": False})
+            if spec.get("lora"):
+                repo, weight, rev = spec["lora"]
+                pipe.load_lora_weights(repo, weight_name=weight, revision=rev,
+                                       token=hf_token)
+                adapters = pipe.get_list_adapters()
+                if not adapters.get("transformer"):
+                    raise RuntimeError(f"LoRA not attached: {adapters}")
+                print(f"[models] LoRA {repo}/{weight}: {adapters}")
             pipe.to(DEVICE)
             if hasattr(getattr(pipe, "vae", None), "enable_slicing"):
                 pipe.vae.enable_slicing()  # sliced VAE decoding, as in the alloc run
@@ -792,10 +849,16 @@ def run_models(model="krea2", smoke=False):
                 """A fresh BlockAdapter per call, handed to cache_dit.enable_cache
                 with the arm's config (cache-dit 1.5.11 enable_cache accepts a
                 BlockAdapter). Call AFTER rb.disable_cache."""
-                adapter = cache_dit.BlockAdapter(
-                    pipe=pipe, transformer=pipe.transformer, blocks=blocks,
-                    forward_pattern=cache_dit.ForwardPattern.Pattern_3,
-                    check_forward_pattern=False)
+                if spec.get("adapter"):
+                    module, name = spec["adapter"]
+                    adapter = getattr(importlib.import_module(
+                        "cache_dit.caching.block_adapters.model_adapters."
+                        + module), name)(pipe)
+                else:
+                    adapter = cache_dit.BlockAdapter(
+                        pipe=pipe, transformer=pipe.transformer, blocks=blocks,
+                        forward_pattern=cache_dit.ForwardPattern.Pattern_3,
+                        check_forward_pattern=False)
                 cfg = rb.make_cache_config(cache_dit, threshold=threshold,
                                            warmup=WARMUP, steps=STEPS, mask=mask)
                 # one forward per step; otherwise the registry guesses CFG

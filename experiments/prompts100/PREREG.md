@@ -16,3 +16,12 @@ Turbo only, fixed cut-off (chosen on test 1 data): flipped skips iff score > 0.1
 ordinary iff score < 0.12. Same pass rule as test 5 in cutoff/PREREG.md.
 
 Invalid run: as in the two earlier PREREGs.
+
+## Second round (added 26 Dec, after the turbo8 and zimage results, before any run)
+
+Two more models, same 100 prompts, seed 0, k = 50, same pass rule, step 4 of 8,
+1024px, H100:
+- ernie: baidu/ERNIE-Image-Turbo, guidance_scale 1.0, prompt enhancer off.
+- qwen: Qwen/Qwen-Image-2512 + lightx2v 8-step V1.0 bf16 LoRA, true_cfg_scale 1.0,
+  the Lightning scheduler (shift 3).
+No cut-off test. Both verdicts are reported whatever they are.
