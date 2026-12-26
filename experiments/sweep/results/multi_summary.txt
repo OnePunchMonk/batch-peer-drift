@@ -1,0 +1,33 @@
+== turbo8 n=40 valid=True
+  two      no clear difference  cache/drop/fewer lpips=0.104/0.105/0.230 psnr=25.659/25.693/20.340 ssim=0.891/0.891/0.786 ci-drop=[-0.0011,+0.0002] ci-fewer=[-0.1541,-0.0983]
+  spread3  cache helps          cache/drop/fewer lpips=0.126/0.127/0.293 psnr=25.216/25.290/18.885 ssim=0.873/0.873/0.741 ci-drop=[-0.0021,-0.0006] ci-fewer=[-0.1959,-0.1402]
+  run3     cache worse          cache/drop/fewer lpips=0.197/0.184/0.293 psnr=24.740/24.973/18.885 ssim=0.836/0.844/0.741 ci-drop=[+0.0102,+0.0163] ci-fewer=[-0.1258,-0.0672]
+== hyper8 n=40 valid=True
+  two      cache worse          cache/drop/fewer lpips=0.106/0.105/0.227 psnr=24.560/24.666/18.940 ssim=0.841/0.843/0.724 ci-drop=[+0.0003,+0.0017] ci-fewer=[-0.1448,-0.1000]
+  spread3  cache worse          cache/drop/fewer lpips=0.147/0.144/0.294 psnr=23.627/23.835/17.597 ssim=0.799/0.804/0.673 ci-drop=[+0.0021,+0.0046] ci-fewer=[-0.1735,-0.1224]
+  run3     cache worse          cache/drop/fewer lpips=0.192/0.177/0.294 psnr=23.458/23.811/17.597 ssim=0.785/0.794/0.673 ci-drop=[+0.0107,+0.0191] ci-fewer=[-0.1334,-0.0741]
+== flux28 n=20 valid=True
+  two      no clear difference  cache/drop/fewer lpips=0.016/0.016/0.128 psnr=34.481/34.535/23.528 ssim=0.976/0.977/0.867 ci-drop=[-0.0010,+0.0009] ci-fewer=[-0.1769,-0.0623]
+  spread3  no clear difference  cache/drop/fewer lpips=0.025/0.025/0.160 psnr=32.279/32.231/21.922 ssim=0.967/0.967/0.834 ci-drop=[-0.0019,+0.0006] ci-fewer=[-0.1977,-0.0848]
+  run3     cache worse          cache/drop/fewer lpips=0.029/0.029/0.160 psnr=31.992/32.043/21.922 ssim=0.960/0.960/0.834 ci-drop=[+0.0000,+0.0005] ci-fewer=[-0.1901,-0.0812]
+  half     no clear difference  cache/drop/fewer lpips=0.130/0.129/0.313 psnr=23.385/23.440/17.084 ssim=0.866/0.867/0.718 ci-drop=[-0.0011,+0.0027] ci-fewer=[-0.2250,-0.1405]
+== zimage n=40 valid=True
+  two      cache worse          cache/drop/fewer lpips=0.083/0.043/0.140 psnr=26.885/30.709/21.676 ssim=0.896/0.944/0.837 ci-drop=[+0.0355,+0.0449] ci-fewer=[-0.0742,-0.0402]
+  spread3  cache worse          cache/drop/fewer lpips=0.108/0.067/0.176 psnr=25.250/29.376/20.172 ssim=0.851/0.913/0.803 ci-drop=[+0.0369,+0.0442] ci-fewer=[-0.0870,-0.0501]
+  run3     cache worse          cache/drop/fewer lpips=0.162/0.087/0.176 psnr=22.795/27.985/20.172 ssim=0.791/0.897/0.803 ci-drop=[+0.0691,+0.0822] ci-fewer=[-0.0351,+0.0068]
+== krea2 n=40 valid=True
+  two      no clear difference  cache/drop/fewer lpips=0.075/0.070/0.253 psnr=26.340/26.261/17.294 ssim=0.916/0.915/0.743 ci-drop=[-0.0005,+0.0142] ci-fewer=[-0.2092,-0.1500]
+  spread3  cache worse          cache/drop/fewer lpips=0.156/0.121/0.321 psnr=25.257/25.449/15.829 ssim=0.868/0.883/0.694 ci-drop=[+0.0263,+0.0454] ci-fewer=[-0.1963,-0.1352]
+  run3     cache worse          cache/drop/fewer lpips=0.207/0.133/0.321 psnr=24.208/24.292/15.829 ssim=0.857/0.872/0.694 ci-drop=[+0.0537,+0.0954] ci-fewer=[-0.1516,-0.0768]
+== ideogram n=40 valid=True
+  two      no clear difference  cache/drop/fewer lpips=0.018/0.018/0.186 psnr=32.254/32.223/18.355 ssim=0.971/0.971/0.793 ci-drop=[-0.0001,+0.0001] ci-fewer=[-0.2046,-0.1327]
+  spread3  no clear difference  cache/drop/fewer lpips=0.042/0.042/0.236 psnr=27.255/27.221/16.941 ssim=0.938/0.937/0.753 ci-drop=[-0.0003,+0.0003] ci-fewer=[-0.2354,-0.1561]
+  run3     cache helps          cache/drop/fewer lpips=0.033/0.033/0.236 psnr=29.754/29.484/16.941 ssim=0.957/0.954/0.753 ci-drop=[-0.0009,-0.0004] ci-fewer=[-0.2475,-0.1621]
+== ernie n=40 valid=True
+  two      cache helps          cache/drop/fewer lpips=0.034/0.035/0.183 psnr=28.618/28.699/18.738 ssim=0.944/0.944/0.758 ci-drop=[-0.0008,-0.0005] ci-fewer=[-0.1692,-0.1287]
+  spread3  cache helps          cache/drop/fewer lpips=0.046/0.057/0.239 psnr=26.826/27.590/17.212 ssim=0.920/0.919/0.702 ci-drop=[-0.0130,-0.0103] ci-fewer=[-0.2152,-0.1721]
+  run3     cache helps          cache/drop/fewer lpips=0.069/0.079/0.239 psnr=25.035/25.422/17.212 ssim=0.881/0.876/0.702 ci-drop=[-0.0111,-0.0091] ci-fewer=[-0.1935,-0.1475]
+== qwen n=40 valid=True
+  two      cache worse          cache/drop/fewer lpips=0.134/0.082/0.216 psnr=23.195/24.569/18.571 ssim=0.765/0.874/0.716 ci-drop=[+0.0437,+0.0616] ci-fewer=[-0.1139,-0.0501]
+  spread3  cache worse          cache/drop/fewer lpips=0.519/0.128/0.264 psnr=19.019/23.743/17.265 ssim=0.475/0.831/0.674 ci-drop=[+0.3752,+0.4086] ci-fewer=[+0.2117,+0.2992]
+  run3     cache worse          cache/drop/fewer lpips=0.417/0.130/0.264 psnr=19.333/23.434/17.265 ssim=0.596/0.829/0.674 ci-drop=[+0.2552,+0.3199] ci-fewer=[+0.1000,+0.2080]

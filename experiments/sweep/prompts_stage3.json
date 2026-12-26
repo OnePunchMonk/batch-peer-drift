@@ -1,0 +1,752 @@
+[
+ {
+  "id": "d105",
+  "category": "Misspellings",
+  "prompt": "Tcennis rpacket."
+ },
+ {
+  "id": "d169",
+  "category": "Reddit",
+  "prompt": "A spider with a moustache bidding an equally gentlemanly grasshopper a good day during his walk to work."
+ },
+ {
+  "id": "d195",
+  "category": "Text",
+  "prompt": "New York Skyline with 'Diffusion' written with fireworks on the sky."
+ },
+ {
+  "id": "d023",
+  "category": "Colors",
+  "prompt": "A black apple and a green backpack."
+ },
+ {
+  "id": "d142",
+  "category": "Reddit",
+  "prompt": "A church with stained glass windows depicting a hamburger and french fries."
+ },
+ {
+  "id": "d021",
+  "category": "Colors",
+  "prompt": "A white car and a red sheep."
+ },
+ {
+  "id": "d184",
+  "category": "Text",
+  "prompt": "A storefront with 'Deep Learning' written on it."
+ },
+ {
+  "id": "d123",
+  "category": "Positional",
+  "prompt": "A tennis racket underneath a traffic light."
+ },
+ {
+  "id": "d088",
+  "category": "Descriptions",
+  "prompt": "A domesticated carnivorous mammal that typically has a long snout, an acute sense of smell, nonretractable claws, and a barking, howling, or whining voice."
+ },
+ {
+  "id": "d193",
+  "category": "Text",
+  "prompt": "A sign that says 'Google Research Pizza Cafe'."
+ },
+ {
+  "id": "d130",
+  "category": "Positional",
+  "prompt": "A pizza on the right of a suitcase."
+ },
+ {
+  "id": "d194",
+  "category": "Text",
+  "prompt": "New York Skyline with 'Hello World' written with fireworks on the sky."
+ },
+ {
+  "id": "d180",
+  "category": "Text",
+  "prompt": "A storefront with 'Hello World' written on it."
+ },
+ {
+  "id": "d186",
+  "category": "Text",
+  "prompt": "A storefront with 'Google Research Pizza Cafe' written on it."
+ },
+ {
+  "id": "d016",
+  "category": "Colors",
+  "prompt": "A red car and a white sheep."
+ },
+ {
+  "id": "d002",
+  "category": "Colors",
+  "prompt": "A black colored car."
+ },
+ {
+  "id": "d102",
+  "category": "Gary Marcus et al. ",
+  "prompt": "A donkey and an octopus are playing a game. The donkey is holding a rope on one end, the octopus is holding onto the other. The donkey holds the rope in its mouth. A cat is jumping over the rope."
+ },
+ {
+  "id": "d045",
+  "category": "Counting",
+  "prompt": "Five dogs on the street."
+ },
+ {
+  "id": "d078",
+  "category": "Descriptions",
+  "prompt": "A connection point by which firefighters can tap into a water supply."
+ },
+ {
+  "id": "d141",
+  "category": "Rare Words",
+  "prompt": "Octothorpe."
+ },
+ {
+  "id": "d001",
+  "category": "Colors",
+  "prompt": "A red colored car."
+ },
+ {
+  "id": "d162",
+  "category": "Reddit",
+  "prompt": "A keyboard made of water, the water is made of light, the light is turned off."
+ },
+ {
+  "id": "d132",
+  "category": "Positional",
+  "prompt": "A stop sign on the right of a refrigerator."
+ },
+ {
+  "id": "d160",
+  "category": "Reddit",
+  "prompt": "A painting by Grant Wood of an astronaut couple, american gothic style."
+ },
+ {
+  "id": "d146",
+  "category": "Reddit",
+  "prompt": "An ancient Egyptian painting depicting an argument over whose turn it is to take out the trash."
+ },
+ {
+  "id": "d114",
+  "category": "Misspellings",
+  "prompt": "A ldarge keybord msical instroument lwith a woden case enmclosig a qsouvnkboajrd and mfgtal strivgf, which are strucrk b hammrs when the nels are depresdsmed.f lhe strsingsj' vibration ie stopped by damperds when the keys re released and can bce regulavewdd for lengh and vnolume y two or three pedalvs."
+ },
+ {
+  "id": "d111",
+  "category": "Misspellings",
+  "prompt": "A sjmall domesticated carnivorious mammnal with sof fuh,y a sthort sout, and retracwtablbe flaws. It iw widexly kept as a pet or for catchitng mic, ad many breeds zhlyde beefn develvoked."
+ },
+ {
+  "id": "d115",
+  "category": "Positional",
+  "prompt": "A train on top of a surfboard."
+ },
+ {
+  "id": "d154",
+  "category": "Reddit",
+  "prompt": "35mm macro shot a kitten licking a baby duck, studio lighting."
+ },
+ {
+  "id": "d197",
+  "category": "Text",
+  "prompt": "New York Skyline with 'NeurIPS' written with fireworks on the sky."
+ },
+ {
+  "id": "d109",
+  "category": "Misspellings",
+  "prompt": "Pafrking metr."
+ },
+ {
+  "id": "d153",
+  "category": "Reddit",
+  "prompt": "An IT-guy trying to fix hardware of a PC tower is being tangled by the PC cables like Laokoon. Marble, copy after Hellenistic original from ca. 200 BC. Found in the Baths of Trajan, 1506."
+ },
+ {
+  "id": "d071",
+  "category": "DALL-E",
+  "prompt": "An emoji of a baby panda wearing a red hat, blue gloves, green shirt, and blue pants."
+ },
+ {
+  "id": "d007",
+  "category": "Colors",
+  "prompt": "A green colored banana."
+ },
+ {
+  "id": "d047",
+  "category": "Counting",
+  "prompt": "One cat and two dogs sitting on the grass."
+ },
+ {
+  "id": "d134",
+  "category": "Positional",
+  "prompt": "A zebra to the right of a fire hydrant."
+ },
+ {
+  "id": "d008",
+  "category": "Colors",
+  "prompt": "A red colored banana."
+ },
+ {
+  "id": "d020",
+  "category": "Colors",
+  "prompt": "A yellow book and a red vase."
+ },
+ {
+  "id": "d121",
+  "category": "Positional",
+  "prompt": "A donut underneath a toilet."
+ },
+ {
+  "id": "d011",
+  "category": "Colors",
+  "prompt": "A black colored sandwich."
+ },
+ {
+  "id": "d094",
+  "category": "Descriptions",
+  "prompt": "A machine resembling a human being and able to replicate certain human movements and functions automatically."
+ },
+ {
+  "id": "d030",
+  "category": "Conflicting",
+  "prompt": "Hovering cow abducting aliens."
+ },
+ {
+  "id": "d178",
+  "category": "Reddit",
+  "prompt": "A realistic photo of a Pomeranian dressed up like a 1980s professional wrestler with neon green and neon orange face paint and bright green wrestling tights with bright orange boots."
+ },
+ {
+  "id": "d092",
+  "category": "Descriptions",
+  "prompt": "A type of digital currency in which a record of transactions is maintained and new units of currency are generated by the computational solution of mathematical problems, and which operates independently of a central bank."
+ },
+ {
+  "id": "d076",
+  "category": "Descriptions",
+  "prompt": "A large motor vehicle carrying passengers by road, typically one serving the public on a fixed route and for a fare."
+ },
+ {
+  "id": "d037",
+  "category": "Counting",
+  "prompt": "Two cars on the street."
+ },
+ {
+  "id": "d136",
+  "category": "Rare Words",
+  "prompt": "Jentacular."
+ },
+ {
+  "id": "d137",
+  "category": "Rare Words",
+  "prompt": "Matutinal."
+ },
+ {
+  "id": "d112",
+  "category": "Misspellings",
+  "prompt": "An instqrumemnt used for cutting cloth, paper, axdz othr thdin mteroial, consamistng of two blades lad one on tvopb of the other and fhastned in tle mixdqdjle so as to bllow them txo be pened and closed by thumb and fitngesr inserted tgrough rings on kthe end oc thei vatndlzes."
+ },
+ {
+  "id": "d157",
+  "category": "Reddit",
+  "prompt": "Greek statue of a man tripping over a cat."
+ },
+ {
+  "id": "d198",
+  "category": "Text",
+  "prompt": "New York Skyline with 'Deep Learning' written with fireworks on the sky."
+ },
+ {
+  "id": "d041",
+  "category": "Counting",
+  "prompt": "One dog on the street."
+ },
+ {
+  "id": "d177",
+  "category": "Reddit",
+  "prompt": "Illustration of a mouse using a mushroom as an umbrella."
+ },
+ {
+  "id": "d110",
+  "category": "Misspellings",
+  "prompt": "A smafml vessef epropoeilled on watvewr by ors, sauls, or han engie."
+ },
+ {
+  "id": "d043",
+  "category": "Counting",
+  "prompt": "Three dogs on the street."
+ },
+ {
+  "id": "d129",
+  "category": "Positional",
+  "prompt": "A carrot on the left of a broccoli."
+ },
+ {
+  "id": "d138",
+  "category": "Rare Words",
+  "prompt": "Peristeronic."
+ },
+ {
+  "id": "d083",
+  "category": "Descriptions",
+  "prompt": "A mechanical or electrical device for measuring time."
+ },
+ {
+  "id": "d049",
+  "category": "Counting",
+  "prompt": "Two cats and one dog sitting on the grass."
+ },
+ {
+  "id": "d171",
+  "category": "Reddit",
+  "prompt": "A bridge connecting Europe and North America on the Atlantic Ocean, bird's eye view."
+ },
+ {
+  "id": "d036",
+  "category": "Counting",
+  "prompt": "One car on the street."
+ },
+ {
+  "id": "d097",
+  "category": "Gary Marcus et al. ",
+  "prompt": "A grocery store refrigerator has pint cartons of milk on the top shelf, quart cartons on the middle shelf, and gallon plastic jugs on the bottom shelf."
+ },
+ {
+  "id": "d050",
+  "category": "Counting",
+  "prompt": "Two cats and two dogs sitting on the grass."
+ },
+ {
+  "id": "d199",
+  "category": "Text",
+  "prompt": "New York Skyline with 'Google Brain Toronto' written with fireworks on the sky."
+ },
+ {
+  "id": "d152",
+  "category": "Reddit",
+  "prompt": "A medieval painting of the wifi not working."
+ },
+ {
+  "id": "d151",
+  "category": "Reddit",
+  "prompt": "A yellow and black bus cruising through the rainforest."
+ },
+ {
+  "id": "d019",
+  "category": "Colors",
+  "prompt": "A green cup and a blue cell phone."
+ },
+ {
+  "id": "d104",
+  "category": "Gary Marcus et al. ",
+  "prompt": "Abraham Lincoln touches his toes while George Washington does chin-ups. Lincoln is barefoot. Washington is wearing boots."
+ },
+ {
+  "id": "d143",
+  "category": "Reddit",
+  "prompt": "Painting of the orange cat Otto von Garfield, Count of Bismarck-Schönhausen, Duke of Lauenburg, Minister-President of Prussia. Depicted wearing a Prussian Pickelhaube and eating his favorite meal - lasagna."
+ },
+ {
+  "id": "d200",
+  "category": "Text",
+  "prompt": "New York Skyline with 'Google Research Pizza Cafe' written with fireworks on the sky."
+ },
+ {
+  "id": "d057",
+  "category": "DALL-E",
+  "prompt": "A triangular pink stop sign. A pink stop sign in the shape of a triangle."
+ },
+ {
+  "id": "d101",
+  "category": "Gary Marcus et al. ",
+  "prompt": "A pear cut into seven pieces arranged in a ring."
+ },
+ {
+  "id": "d164",
+  "category": "Reddit",
+  "prompt": "Hyper-realistic photo of an abandoned industrial site during a storm."
+ },
+ {
+  "id": "d073",
+  "category": "DALL-E",
+  "prompt": "A side view of an owl sitting in a field."
+ },
+ {
+  "id": "d013",
+  "category": "Colors",
+  "prompt": "A pink colored giraffe."
+ },
+ {
+  "id": "d108",
+  "category": "Misspellings",
+  "prompt": "Dininrg tablez."
+ },
+ {
+  "id": "d027",
+  "category": "Conflicting",
+  "prompt": "A pizza cooking an oven."
+ },
+ {
+  "id": "d113",
+  "category": "Misspellings",
+  "prompt": "A domesticated carnivvorous mzammal that typicbally hfaas a lons sfnout, an acxujte sense off osmell, noneetractaaln crlaws, anid xbarkring,y howlingu, or whining rvoiche."
+ },
+ {
+  "id": "d040",
+  "category": "Counting",
+  "prompt": "Five cars on the street."
+ },
+ {
+  "id": "d015",
+  "category": "Colors",
+  "prompt": "A brown colored giraffe."
+ },
+ {
+  "id": "d182",
+  "category": "Text",
+  "prompt": "A storefront with 'Text to Image' written on it."
+ },
+ {
+  "id": "d074",
+  "category": "DALL-E",
+  "prompt": "A cross-section view of a brain."
+ },
+ {
+  "id": "d172",
+  "category": "Reddit",
+  "prompt": "A maglev train going vertically downward in high speed, New York Times photojournalism."
+ },
+ {
+  "id": "d145",
+  "category": "Reddit",
+  "prompt": "A photo of a confused grizzly bear in calculus class."
+ },
+ {
+  "id": "d068",
+  "category": "DALL-E",
+  "prompt": "A stack of 3 cubes. A red cube is on the top, sitting on a red cube. The red cube is in the middle, sitting on a green cube. The green cube is on the bottom."
+ },
+ {
+  "id": "d119",
+  "category": "Positional",
+  "prompt": "A laptop on top of a teddy bear."
+ },
+ {
+  "id": "d166",
+  "category": "Reddit",
+  "prompt": "A real life photography of super mario, 8k Ultra HD."
+ },
+ {
+  "id": "d039",
+  "category": "Counting",
+  "prompt": "Four cars on the street."
+ },
+ {
+  "id": "d098",
+  "category": "Gary Marcus et al. ",
+  "prompt": "In late afternoon in January in New England, a man stands in the shadow of a maple tree."
+ },
+ {
+  "id": "d185",
+  "category": "Text",
+  "prompt": "A storefront with 'Google Brain Toronto' written on it."
+ },
+ {
+  "id": "d066",
+  "category": "DALL-E",
+  "prompt": "A small blue book sitting on a large red book."
+ },
+ {
+  "id": "d069",
+  "category": "DALL-E",
+  "prompt": "A stack of 3 books. A green book is on the top, sitting on a red book. The red book is in the middle, sitting on a blue book. The blue book is on the bottom."
+ },
+ {
+  "id": "d014",
+  "category": "Colors",
+  "prompt": "A yellow colored giraffe."
+ },
+ {
+  "id": "d048",
+  "category": "Counting",
+  "prompt": "One cat and three dogs sitting on the grass."
+ },
+ {
+  "id": "d128",
+  "category": "Positional",
+  "prompt": "A cat on the left of a dog."
+ },
+ {
+  "id": "d009",
+  "category": "Colors",
+  "prompt": "A black colored banana."
+ },
+ {
+  "id": "d053",
+  "category": "Counting",
+  "prompt": "Three cats and two dogs sitting on the grass."
+ },
+ {
+  "id": "d150",
+  "category": "Reddit",
+  "prompt": "Lego Arnold Schwarzenegger."
+ },
+ {
+  "id": "d024",
+  "category": "Colors",
+  "prompt": "A blue cup and a green cell phone."
+ },
+ {
+  "id": "d133",
+  "category": "Positional",
+  "prompt": "A sheep to the right of a wine glass."
+ },
+ {
+  "id": "d175",
+  "category": "Reddit",
+  "prompt": "Darth Vader playing with raccoon in Mars during sunset."
+ },
+ {
+  "id": "d122",
+  "category": "Positional",
+  "prompt": "A hair drier underneath a sheep."
+ },
+ {
+  "id": "d165",
+  "category": "Reddit",
+  "prompt": "A screenshot of an iOS app for ordering different types of milk."
+ },
+ {
+  "id": "d054",
+  "category": "Counting",
+  "prompt": "Three cats and three dogs sitting on the grass."
+ },
+ {
+  "id": "d087",
+  "category": "Descriptions",
+  "prompt": "A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws. It is widely kept as a pet or for catching mice, and many breeds have been developed."
+ },
+ {
+  "id": "d082",
+  "category": "Descriptions",
+  "prompt": "An appliance or compartment which is artificially kept cool and used to store food and drink."
+ },
+ {
+  "id": "d163",
+  "category": "Reddit",
+  "prompt": "Painting of Mona Lisa but the view is from behind of Mona Lisa."
+ },
+ {
+  "id": "d035",
+  "category": "Conflicting",
+  "prompt": "A fish eating a pelican."
+ },
+ {
+  "id": "d161",
+  "category": "Reddit",
+  "prompt": "An oil painting portrait of the regal Burger King posing with a Whopper."
+ },
+ {
+  "id": "d107",
+  "category": "Misspellings",
+  "prompt": "Rbefraigerator."
+ },
+ {
+  "id": "d144",
+  "category": "Reddit",
+  "prompt": "A baby fennec sneezing onto a strawberry, detailed, macro, studio light, droplets, backlit ears."
+ },
+ {
+  "id": "d070",
+  "category": "DALL-E",
+  "prompt": "An emoji of a baby panda wearing a red hat, green gloves, red shirt, and green pants."
+ },
+ {
+  "id": "d062",
+  "category": "DALL-E",
+  "prompt": "A single clock is sitting on a table."
+ },
+ {
+  "id": "d005",
+  "category": "Colors",
+  "prompt": "A red colored dog."
+ },
+ {
+  "id": "d135",
+  "category": "Rare Words",
+  "prompt": "Acersecomicke."
+ },
+ {
+  "id": "d090",
+  "category": "Descriptions",
+  "prompt": "An American multinational technology company that focuses on artificial intelligence, search engine, online advertising, cloud computing, computer software, quantum computing, e-commerce, and consumer electronics."
+ },
+ {
+  "id": "d124",
+  "category": "Positional",
+  "prompt": "A zebra underneath a broccoli."
+ },
+ {
+  "id": "d190",
+  "category": "Text",
+  "prompt": "A sign that says 'NeurIPS'."
+ },
+ {
+  "id": "d131",
+  "category": "Positional",
+  "prompt": "A cat on the right of a tennis racket."
+ },
+ {
+  "id": "d125",
+  "category": "Positional",
+  "prompt": "A banana on the left of an apple."
+ },
+ {
+  "id": "d017",
+  "category": "Colors",
+  "prompt": "A blue bird and a brown bear."
+ },
+ {
+  "id": "d044",
+  "category": "Counting",
+  "prompt": "Four dogs on the street."
+ },
+ {
+  "id": "d118",
+  "category": "Positional",
+  "prompt": "An umbrella on top of a spoon."
+ },
+ {
+  "id": "d116",
+  "category": "Positional",
+  "prompt": "A wine glass on top of a dog."
+ },
+ {
+  "id": "d086",
+  "category": "Descriptions",
+  "prompt": "A long curved fruit which grows in clusters and has soft pulpy flesh and yellow skin when ripe."
+ },
+ {
+  "id": "d192",
+  "category": "Text",
+  "prompt": "A sign that says 'Google Brain Toronto'."
+ },
+ {
+  "id": "d051",
+  "category": "Counting",
+  "prompt": "Two cats and three dogs sitting on the grass."
+ },
+ {
+  "id": "d189",
+  "category": "Text",
+  "prompt": "A sign that says 'Text to Image'."
+ },
+ {
+  "id": "d067",
+  "category": "DALL-E",
+  "prompt": "A stack of 3 plates. A blue plate is on the top, sitting on a blue plate. The blue plate is in the middle, sitting on a green plate. The green plate is on the bottom."
+ },
+ {
+  "id": "d029",
+  "category": "Conflicting",
+  "prompt": "A blue coloured pizza."
+ },
+ {
+  "id": "d099",
+  "category": "Gary Marcus et al. ",
+  "prompt": "An elephant is behind a tree. You can see the trunk on one side and the back legs on the other."
+ },
+ {
+  "id": "d139",
+  "category": "Rare Words",
+  "prompt": "Artophagous."
+ },
+ {
+  "id": "d158",
+  "category": "Reddit",
+  "prompt": "An old photograph of a 1920s airship shaped like a pig, floating over a wheat field."
+ },
+ {
+  "id": "d059",
+  "category": "DALL-E",
+  "prompt": "A sphere made of kitchen tile. A sphere with the texture of kitchen tile."
+ },
+ {
+  "id": "d103",
+  "category": "Gary Marcus et al. ",
+  "prompt": "Supreme Court Justices play a baseball game with the FBI. The FBI is at bat, the justices are on the field."
+ },
+ {
+  "id": "d080",
+  "category": "Descriptions",
+  "prompt": "A device consisting of a circular canopy of cloth on a folding metal frame supported by a central rod, used as protection against rain or sometimes sun."
+ },
+ {
+  "id": "d168",
+  "category": "Reddit",
+  "prompt": "Photo of a mega Lego space station inside a kid's bedroom."
+ },
+ {
+  "id": "d061",
+  "category": "DALL-E",
+  "prompt": "A collection of nail is sitting on a table."
+ },
+ {
+  "id": "d170",
+  "category": "Reddit",
+  "prompt": "A photocopy of a photograph of a painting of a sculpture of a giraffe."
+ },
+ {
+  "id": "d025",
+  "category": "Colors",
+  "prompt": "A red book and a yellow vase."
+ },
+ {
+  "id": "d065",
+  "category": "DALL-E",
+  "prompt": "An illustration of a small green elephant standing behind a large red mouse."
+ },
+ {
+  "id": "d106",
+  "category": "Misspellings",
+  "prompt": "Bzaseball galove."
+ },
+ {
+  "id": "d072",
+  "category": "DALL-E",
+  "prompt": "A fisheye lens view of a turtle sitting in a forest."
+ },
+ {
+  "id": "d058",
+  "category": "DALL-E",
+  "prompt": "A cube made of denim. A cube with the texture of denim."
+ },
+ {
+  "id": "d031",
+  "category": "Conflicting",
+  "prompt": "A panda making latte art."
+ },
+ {
+  "id": "d095",
+  "category": "Gary Marcus et al. ",
+  "prompt": "Paying for a quarter-sized pizza with a pizza-sized quarter."
+ },
+ {
+  "id": "d149",
+  "category": "Reddit",
+  "prompt": "A 1960s yearbook photo with animals dressed as humans."
+ },
+ {
+  "id": "d018",
+  "category": "Colors",
+  "prompt": "A green apple and a black backpack."
+ },
+ {
+  "id": "d032",
+  "category": "Conflicting",
+  "prompt": "A shark in the desert."
+ },
+ {
+  "id": "d181",
+  "category": "Text",
+  "prompt": "A storefront with 'Diffusion' written on it."
+ }
+]

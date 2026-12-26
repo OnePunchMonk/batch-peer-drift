@@ -6,6 +6,31 @@
 
 Step caches such as cache-dit skip transformer blocks on steps where features barely change. When requests are batched, the change is averaged over the whole batch, so one skip or compute decision covers everyone. This repo measures what that does to each request.
 
+## Latest: caching a step is usually no better than dropping it
+
+Eight setups, DrawBench prompts, 1024px, H100, cache-dit 1.5.11 with plain first-block residual reuse (F1B0). "Drop" removes the same steps from the schedule, so both make the same number of model calls. LPIPS to the uncached image, lower is better.
+
+25 multi-step skip patterns (2, 3 or 12 skipped steps, [rules written first](experiments/sweep/MULTI.md), [numbers](experiments/sweep/results/multi_summary.txt)):
+
+| Cache against drop | Patterns | With a gap of 0.01 or more |
+|---|---|---|
+| Cache better | 5 | 2 (ERNIE only) |
+| No clear difference | 7 | 0 |
+| Cache worse | 13 | 10 |
+
+| Example | Cache | Drop | Normal run with fewer steps |
+|---|---|---|---|
+| Qwen-Image Lightning, 3 of 8 steps | 0.519 | 0.128 | 0.264 |
+| Z-Image Turbo, 3 consecutive of 8 | 0.162 | 0.087 | 0.176 |
+| FLUX.1-dev, 12 of 28 | 0.130 | 0.129 | 0.313 |
+| ERNIE-Image-Turbo, 3 of 8 | 0.046 | 0.057 | 0.239 |
+
+Single skips at every step give the same picture ([rules](experiments/sweep/PREREG.md), [numbers](experiments/sweep/results/single_summary.txt)).
+
+Limits: only plain residual reuse was tested, not TaylorSeer or other calibrators. All metrics measure closeness to the uncached image, not image quality, and a run with fewer steps changes the whole image. One seed. 150 DrawBench prompts are held out and unused.
+
+**This narrows the older follow-up sections below.** On the new prompts the inverted ranking held at every step only for FLUX.1-dev Turbo and Hyper; it did not replicate for Z-Image. On FLUX the cost of caching a step and of dropping it rank prompts almost identically, so the score there tracks how sensitive a prompt is to losing a step, not a cache-specific error.
+
 ## Findings
 
 FLUX.1-dev on one H100 80GB, 1024px, batch 4, 16 prompts x 2 seeds, 3 peer mixes.
@@ -27,6 +52,8 @@ Drift is LPIPS between an image made with the batched schedule and the solo cach
 Full write-up: [study](docs/results/flux-batch-decision/README.md).
 
 ## Follow-up: which requests should skip?
+
+*Earlier result, narrowed by the section "Latest" above. These rankings do not show that caching beats dropping the step.*
 
 ![Quality loss by skip rule](docs/media/results.png)
 
